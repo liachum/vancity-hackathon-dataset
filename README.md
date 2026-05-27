@@ -16,6 +16,33 @@ Corporate Ops/Finance/HR, Insurance, and Values-Based Banking / ESG.
 
 ---
 
+## 👋 Hackathon participants — start here
+
+Welcome! Here's a 3-step path to get up and running:
+
+**1. Pick how you want to consume the data.** You have four options:
+
+| If you want to... | Go to | Time |
+|---|---|---|
+| Just download CSVs and play | [`data/csv/`](data/csv/) — click any file, **Download raw**, drop into Excel / pandas / DuckDB | 30 sec |
+| Load all 15 tables into your own Databricks workspace in one click | [`notebooks/00_quickstart.py`](notebooks/00_quickstart.py) — import into your workspace, set the `target_catalog` widget, **Run All** | ~2 min |
+| Run pure SQL in any warehouse | [`sql/setup.sql`](sql/setup.sql) — find/replace `${X}` with your `catalog.schema`, run | ~5 min |
+| Regenerate everything from scratch | [`generators/`](generators/) — `pip install -r requirements.txt && python -m generators.generate_all` | ~10 sec |
+
+**2. Skim the [4 domains](#the-4-domains) below** so you know what's where.
+
+**3. Hunt for the six anomalies.** The dataset has six planted "stories"
+that you can uncover with SQL, Genie, or any BI tool. The hints in
+[Anomaly hints](#anomaly-hints) point you at the right shape of question
+without spoiling the answer. Treat them as warm-ups — then go build
+something interesting with the data.
+
+> **Already have Databricks Genie?** Point a Genie space at the 15 tables
+> and try: *"What is happening at the Mount Pleasant branch in 2025?"*
+> or *"Did any insurance claim category spike in Q4 2025?"*
+
+---
+
 ## Just grab the data (the Kaggle-style path)
 
 You do **not** need to clone the repo or run any Python. The data is
