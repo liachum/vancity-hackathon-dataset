@@ -1,0 +1,501 @@
+journal_entry_id,journal_batch_id,posting_date,fiscal_period,account_number,account_name,account_type,debit_amount_cad,credit_amount_cad,description,department
+800000,JB-000001,2026-02-07,2026-02,1000,Cash on Hand,ASSET,635488.03,0.0,DR entry — Cash on Hand,Commercial Banking
+800001,JB-000001,2026-02-07,2026-02,2100,Member Deposits,LIABILITY,0.0,635488.03,CR entry — Member Deposits,Commercial Banking
+800002,JB-000002,2026-03-29,2026-03,5400,Community Impact Contributions,EXPENSE,74474.63,0.0,DR entry — Community Impact Contributions,Community Impact
+800003,JB-000002,2026-03-29,2026-03,5000,Interest Expense,EXPENSE,0.0,74474.63,CR entry — Interest Expense,Community Impact
+800004,JB-000003,2026-02-01,2026-02,5100,Salaries & Benefits,EXPENSE,490.18,0.0,DR entry — Salaries & Benefits,Commercial Banking
+800005,JB-000003,2026-02-01,2026-02,2300,Borrowings from Central 1,LIABILITY,0.0,490.18,CR entry — Borrowings from Central 1,Commercial Banking
+800006,JB-000004,2025-07-15,2025-07,1000,Cash on Hand,ASSET,152144.72,0.0,DR entry — Cash on Hand,People & Culture
+800007,JB-000004,2025-07-15,2025-07,2100,Member Deposits,LIABILITY,0.0,152144.72,CR entry — Member Deposits,People & Culture
+800008,JB-000005,2025-09-10,2025-09,4200,Insurance Commission Revenue,REVENUE,33190.58,0.0,DR entry — Insurance Commission Revenue,Risk & Compliance
+800009,JB-000005,2025-09-10,2025-09,3000,Member Equity Shares,EQUITY,0.0,33190.58,CR entry — Member Equity Shares,Risk & Compliance
+800010,JB-000006,2026-02-12,2026-02,1200,Member Loans Receivable,ASSET,8745.76,0.0,DR entry — Member Loans Receivable,Community Impact
+800011,JB-000006,2026-02-12,2026-02,4000,Interest Income,REVENUE,0.0,8745.76,CR entry — Interest Income,Community Impact
+800012,JB-000007,2026-01-15,2026-01,1000,Cash on Hand,ASSET,120597.87,0.0,DR entry — Cash on Hand,Finance & Treasury
+800013,JB-000007,2026-01-15,2026-01,2100,Member Deposits,LIABILITY,0.0,120597.87,CR entry — Member Deposits,Finance & Treasury
+800014,JB-000008,2026-05-24,2026-05,1000,Cash on Hand,ASSET,127497.6,0.0,DR entry — Cash on Hand,People & Culture
+800015,JB-000008,2026-05-24,2026-05,2100,Member Deposits,LIABILITY,0.0,127497.6,CR entry — Member Deposits,People & Culture
+800016,JB-000009,2025-12-16,2025-12,5400,Community Impact Contributions,EXPENSE,82419.6,0.0,DR entry — Community Impact Contributions,Technology
+800017,JB-000009,2025-12-16,2025-12,5200,Occupancy & Branch Operations,EXPENSE,0.0,82419.6,CR entry — Occupancy & Branch Operations,Technology
+800018,JB-000010,2026-03-29,2026-03,5200,Occupancy & Branch Operations,EXPENSE,87112.5,0.0,DR entry — Occupancy & Branch Operations,Member Experience
+800019,JB-000010,2026-03-29,2026-03,4200,Insurance Commission Revenue,REVENUE,0.0,87112.5,CR entry — Insurance Commission Revenue,Member Experience
+800020,JB-000011,2026-03-10,2026-03,5200,Occupancy & Branch Operations,EXPENSE,49329.29,0.0,DR entry — Occupancy & Branch Operations,Retail Banking
+800021,JB-000011,2026-03-10,2026-03,5300,Technology & Operations,EXPENSE,0.0,49329.29,CR entry — Technology & Operations,Retail Banking
+800022,JB-000012,2025-07-31,2025-07,1100,Investment Securities,ASSET,84276.64,0.0,DR entry — Investment Securities,Commercial Banking
+800023,JB-000012,2025-07-31,2025-07,5300,Technology & Operations,EXPENSE,0.0,84276.64,CR entry — Technology & Operations,Commercial Banking
+800024,JB-000013,2025-12-31,2025-12,5200,Occupancy & Branch Operations,EXPENSE,45930.22,0.0,DR entry — Occupancy & Branch Operations,Insurance Solutions
+800025,JB-000013,2025-12-31,2025-12,1400,Premises & Equipment,ASSET,0.0,45930.22,CR entry — Premises & Equipment,Insurance Solutions
+800026,JB-000014,2025-07-27,2025-07,5100,Salaries & Benefits,EXPENSE,67951.08,0.0,DR entry — Salaries & Benefits,Community Impact
+800027,JB-000014,2025-07-27,2025-07,5200,Occupancy & Branch Operations,EXPENSE,0.0,67951.08,CR entry — Occupancy & Branch Operations,Community Impact
+800028,JB-000015,2025-12-17,2025-12,1000,Cash on Hand,ASSET,389621.89,0.0,DR entry — Cash on Hand,Community Impact
+800029,JB-000015,2025-12-17,2025-12,2100,Member Deposits,LIABILITY,0.0,389621.89,CR entry — Member Deposits,Community Impact
+800030,JB-000016,2025-12-17,2025-12,5000,Interest Expense,EXPENSE,28141.95,0.0,DR entry — Interest Expense,Member Experience
+800031,JB-000016,2025-12-17,2025-12,2200,Term Deposits,LIABILITY,0.0,28141.95,CR entry — Term Deposits,Member Experience
+800032,JB-000017,2025-08-10,2025-08,1000,Cash on Hand,ASSET,214971.03,0.0,DR entry — Cash on Hand,Finance & Treasury
+800033,JB-000017,2025-08-10,2025-08,2100,Member Deposits,LIABILITY,0.0,214971.03,CR entry — Member Deposits,Finance & Treasury
+800034,JB-000018,2026-02-17,2026-02,5200,Occupancy & Branch Operations,EXPENSE,87563.05,0.0,DR entry — Occupancy & Branch Operations,Member Experience
+800035,JB-000018,2026-02-17,2026-02,4100,Fee Income,REVENUE,0.0,87563.05,CR entry — Fee Income,Member Experience
+800036,JB-000019,2026-01-19,2026-01,5300,Technology & Operations,EXPENSE,76804.14,0.0,DR entry — Technology & Operations,Community Impact
+800037,JB-000019,2026-01-19,2026-01,5200,Occupancy & Branch Operations,EXPENSE,0.0,76804.14,CR entry — Occupancy & Branch Operations,Community Impact
+800038,JB-000020,2025-06-12,2025-06,3100,Retained Earnings,EQUITY,43612.87,0.0,DR entry — Retained Earnings,Commercial Banking
+800039,JB-000020,2025-06-12,2025-06,4000,Interest Income,REVENUE,0.0,43612.87,CR entry — Interest Income,Commercial Banking
+800040,JB-000021,2026-02-13,2026-02,3000,Member Equity Shares,EQUITY,87606.71,0.0,DR entry — Member Equity Shares,Wealth Management
+800041,JB-000021,2026-02-13,2026-02,5100,Salaries & Benefits,EXPENSE,0.0,87606.71,CR entry — Salaries & Benefits,Wealth Management
+800042,JB-000022,2026-01-26,2026-01,1200,Member Loans Receivable,ASSET,85834.23,0.0,DR entry — Member Loans Receivable,Risk & Compliance
+800043,JB-000022,2026-01-26,2026-01,3000,Member Equity Shares,EQUITY,0.0,85834.23,CR entry — Member Equity Shares,Risk & Compliance
+800044,JB-000023,2025-12-22,2025-12,1000,Cash on Hand,ASSET,138651.62,0.0,DR entry — Cash on Hand,Commercial Banking
+800045,JB-000023,2025-12-22,2025-12,2100,Member Deposits,LIABILITY,0.0,138651.62,CR entry — Member Deposits,Commercial Banking
+800046,JB-000024,2026-03-19,2026-03,1000,Cash on Hand,ASSET,409341.92,0.0,DR entry — Cash on Hand,Finance & Treasury
+800047,JB-000024,2026-03-19,2026-03,2100,Member Deposits,LIABILITY,0.0,409341.92,CR entry — Member Deposits,Finance & Treasury
+800048,JB-000025,2025-09-29,2025-09,1300,Member Mortgages Receivable,ASSET,71488.26,0.0,DR entry — Member Mortgages Receivable,Member Experience
+800049,JB-000025,2025-09-29,2025-09,1100,Investment Securities,ASSET,0.0,71488.26,CR entry — Investment Securities,Member Experience
+800050,JB-000026,2026-04-16,2026-04,4100,Fee Income,REVENUE,736.17,0.0,DR entry — Fee Income,Finance & Treasury
+800051,JB-000026,2026-04-16,2026-04,1400,Premises & Equipment,ASSET,0.0,736.17,CR entry — Premises & Equipment,Finance & Treasury
+800052,JB-000027,2026-02-01,2026-02,1400,Premises & Equipment,ASSET,45065.19,0.0,DR entry — Premises & Equipment,Wealth Management
+800053,JB-000027,2026-02-01,2026-02,2300,Borrowings from Central 1,LIABILITY,0.0,45065.19,CR entry — Borrowings from Central 1,Wealth Management
+800054,JB-000028,2026-05-15,2026-05,5300,Technology & Operations,EXPENSE,8250.05,0.0,DR entry — Technology & Operations,Wealth Management
+800055,JB-000028,2026-05-15,2026-05,3100,Retained Earnings,EQUITY,0.0,8250.05,CR entry — Retained Earnings,Wealth Management
+800056,JB-000029,2026-03-22,2026-03,3100,Retained Earnings,EQUITY,39290.71,0.0,DR entry — Retained Earnings,Wealth Management
+800057,JB-000029,2026-03-22,2026-03,5300,Technology & Operations,EXPENSE,0.0,39290.71,CR entry — Technology & Operations,Wealth Management
+800058,JB-000030,2025-09-03,2025-09,4200,Insurance Commission Revenue,REVENUE,91098.62,0.0,DR entry — Insurance Commission Revenue,Technology
+800059,JB-000030,2025-09-03,2025-09,1000,Cash on Hand,ASSET,0.0,91098.62,CR entry — Cash on Hand,Technology
+800060,JB-000031,2025-06-21,2025-06,4100,Fee Income,REVENUE,88798.01,0.0,DR entry — Fee Income,Retail Banking
+800061,JB-000031,2025-06-21,2025-06,5400,Community Impact Contributions,EXPENSE,0.0,88798.01,CR entry — Community Impact Contributions,Retail Banking
+800062,JB-000032,2026-01-24,2026-01,1000,Cash on Hand,ASSET,203871.18,0.0,DR entry — Cash on Hand,Risk & Compliance
+800063,JB-000032,2026-01-24,2026-01,2100,Member Deposits,LIABILITY,0.0,203871.18,CR entry — Member Deposits,Risk & Compliance
+800064,JB-000033,2026-02-04,2026-02,5100,Salaries & Benefits,EXPENSE,14831.13,0.0,DR entry — Salaries & Benefits,Community Impact
+800065,JB-000033,2026-02-04,2026-02,2100,Member Deposits,LIABILITY,0.0,14831.13,CR entry — Member Deposits,Community Impact
+800066,JB-000034,2026-04-10,2026-04,1000,Cash on Hand,ASSET,117607.75,0.0,DR entry — Cash on Hand,Finance & Treasury
+800067,JB-000034,2026-04-10,2026-04,2100,Member Deposits,LIABILITY,0.0,117607.75,CR entry — Member Deposits,Finance & Treasury
+800068,JB-000035,2026-05-24,2026-05,1000,Cash on Hand,ASSET,36200.08,0.0,DR entry — Cash on Hand,Technology
+800069,JB-000035,2026-05-24,2026-05,2100,Member Deposits,LIABILITY,0.0,36200.08,CR entry — Member Deposits,Technology
+800070,JB-000036,2026-04-22,2026-04,1000,Cash on Hand,ASSET,296043.91,0.0,DR entry — Cash on Hand,Retail Banking
+800071,JB-000036,2026-04-22,2026-04,2100,Member Deposits,LIABILITY,0.0,296043.91,CR entry — Member Deposits,Retail Banking
+800072,JB-000037,2025-06-19,2025-06,5100,Salaries & Benefits,EXPENSE,46093.91,0.0,DR entry — Salaries & Benefits,Retail Banking
+800073,JB-000037,2025-06-19,2025-06,2200,Term Deposits,LIABILITY,0.0,46093.91,CR entry — Term Deposits,Retail Banking
+800074,JB-000038,2026-02-21,2026-02,1000,Cash on Hand,ASSET,187476.96,0.0,DR entry — Cash on Hand,Wealth Management
+800075,JB-000038,2026-02-21,2026-02,2100,Member Deposits,LIABILITY,0.0,187476.96,CR entry — Member Deposits,Wealth Management
+800076,JB-000039,2025-08-29,2025-08,1000,Cash on Hand,ASSET,133941.29,0.0,DR entry — Cash on Hand,Technology
+800077,JB-000039,2025-08-29,2025-08,2100,Member Deposits,LIABILITY,0.0,133941.29,CR entry — Member Deposits,Technology
+800078,JB-000040,2025-07-05,2025-07,4200,Insurance Commission Revenue,REVENUE,17987.08,0.0,DR entry — Insurance Commission Revenue,Wealth Management
+800079,JB-000040,2025-07-05,2025-07,3100,Retained Earnings,EQUITY,0.0,17987.08,CR entry — Retained Earnings,Wealth Management
+800080,JB-000041,2026-02-04,2026-02,1000,Cash on Hand,ASSET,714202.83,0.0,DR entry — Cash on Hand,Member Experience
+800081,JB-000041,2026-02-04,2026-02,2100,Member Deposits,LIABILITY,0.0,714202.83,CR entry — Member Deposits,Member Experience
+800082,JB-000042,2025-11-08,2025-11,5300,Technology & Operations,EXPENSE,42374.23,0.0,DR entry — Technology & Operations,Community Impact
+800083,JB-000042,2025-11-08,2025-11,5200,Occupancy & Branch Operations,EXPENSE,0.0,42374.23,CR entry — Occupancy & Branch Operations,Community Impact
+800084,JB-000043,2025-10-13,2025-10,1300,Member Mortgages Receivable,ASSET,22168.97,0.0,DR entry — Member Mortgages Receivable,Commercial Banking
+800085,JB-000043,2025-10-13,2025-10,2200,Term Deposits,LIABILITY,0.0,22168.97,CR entry — Term Deposits,Commercial Banking
+800086,JB-000044,2026-04-21,2026-04,4000,Interest Income,REVENUE,51894.45,0.0,DR entry — Interest Income,Wealth Management
+800087,JB-000044,2026-04-21,2026-04,5000,Interest Expense,EXPENSE,0.0,51894.45,CR entry — Interest Expense,Wealth Management
+800088,JB-000045,2025-11-22,2025-11,2100,Member Deposits,LIABILITY,53499.74,0.0,DR entry — Member Deposits,Finance & Treasury
+800089,JB-000045,2025-11-22,2025-11,4100,Fee Income,REVENUE,0.0,53499.74,CR entry — Fee Income,Finance & Treasury
+800090,JB-000046,2025-09-13,2025-09,1300,Member Mortgages Receivable,ASSET,52912.03,0.0,DR entry — Member Mortgages Receivable,Finance & Treasury
+800091,JB-000046,2025-09-13,2025-09,3000,Member Equity Shares,EQUITY,0.0,52912.03,CR entry — Member Equity Shares,Finance & Treasury
+800092,JB-000047,2026-03-13,2026-03,3100,Retained Earnings,EQUITY,63761.62,0.0,DR entry — Retained Earnings,Wealth Management
+800093,JB-000047,2026-03-13,2026-03,3000,Member Equity Shares,EQUITY,0.0,63761.62,CR entry — Member Equity Shares,Wealth Management
+800094,JB-000048,2025-10-08,2025-10,1000,Cash on Hand,ASSET,84046.21,0.0,DR entry — Cash on Hand,Commercial Banking
+800095,JB-000048,2025-10-08,2025-10,2100,Member Deposits,LIABILITY,0.0,84046.21,CR entry — Member Deposits,Commercial Banking
+800096,JB-000049,2025-11-24,2025-11,2100,Member Deposits,LIABILITY,48252.88,0.0,DR entry — Member Deposits,Member Experience
+800097,JB-000049,2025-11-24,2025-11,1300,Member Mortgages Receivable,ASSET,0.0,48252.88,CR entry — Member Mortgages Receivable,Member Experience
+800098,JB-000050,2025-06-27,2025-06,3100,Retained Earnings,EQUITY,15541.79,0.0,DR entry — Retained Earnings,Member Experience
+800099,JB-000050,2025-06-27,2025-06,4000,Interest Income,REVENUE,0.0,15541.79,CR entry — Interest Income,Member Experience
+800100,JB-000051,2025-12-22,2025-12,1000,Cash on Hand,ASSET,646372.11,0.0,DR entry — Cash on Hand,Member Experience
+800101,JB-000051,2025-12-22,2025-12,2100,Member Deposits,LIABILITY,0.0,646372.11,CR entry — Member Deposits,Member Experience
+800102,JB-000052,2025-06-02,2025-06,1100,Investment Securities,ASSET,22537.6,0.0,DR entry — Investment Securities,Member Experience
+800103,JB-000052,2025-06-02,2025-06,1300,Member Mortgages Receivable,ASSET,0.0,22537.6,CR entry — Member Mortgages Receivable,Member Experience
+800104,JB-000053,2026-05-12,2026-05,1000,Cash on Hand,ASSET,186159.37,0.0,DR entry — Cash on Hand,Risk & Compliance
+800105,JB-000053,2026-05-12,2026-05,2100,Member Deposits,LIABILITY,0.0,186159.37,CR entry — Member Deposits,Risk & Compliance
+800106,JB-000054,2026-01-14,2026-01,1000,Cash on Hand,ASSET,418293.65,0.0,DR entry — Cash on Hand,Finance & Treasury
+800107,JB-000054,2026-01-14,2026-01,2100,Member Deposits,LIABILITY,0.0,418293.65,CR entry — Member Deposits,Finance & Treasury
+800108,JB-000055,2025-12-18,2025-12,1000,Cash on Hand,ASSET,188718.74,0.0,DR entry — Cash on Hand,People & Culture
+800109,JB-000055,2025-12-18,2025-12,2100,Member Deposits,LIABILITY,0.0,188718.74,CR entry — Member Deposits,People & Culture
+800110,JB-000056,2026-05-07,2026-05,1300,Member Mortgages Receivable,ASSET,81858.25,0.0,DR entry — Member Mortgages Receivable,Member Experience
+800111,JB-000056,2026-05-07,2026-05,4100,Fee Income,REVENUE,0.0,81858.25,CR entry — Fee Income,Member Experience
+800112,JB-000057,2025-11-24,2025-11,1000,Cash on Hand,ASSET,69834.66,0.0,DR entry — Cash on Hand,Retail Banking
+800113,JB-000057,2025-11-24,2025-11,2100,Member Deposits,LIABILITY,0.0,69834.66,CR entry — Member Deposits,Retail Banking
+800114,JB-000058,2025-11-11,2025-11,1000,Cash on Hand,ASSET,244075.92,0.0,DR entry — Cash on Hand,Commercial Banking
+800115,JB-000058,2025-11-11,2025-11,2100,Member Deposits,LIABILITY,0.0,244075.92,CR entry — Member Deposits,Commercial Banking
+800116,JB-000059,2025-12-25,2025-12,1000,Cash on Hand,ASSET,259617.79,0.0,DR entry — Cash on Hand,Community Impact
+800117,JB-000059,2025-12-25,2025-12,2100,Member Deposits,LIABILITY,0.0,259617.79,CR entry — Member Deposits,Community Impact
+800118,JB-000060,2025-09-04,2025-09,5400,Community Impact Contributions,EXPENSE,68629.01,0.0,DR entry — Community Impact Contributions,Commercial Banking
+800119,JB-000060,2025-09-04,2025-09,1100,Investment Securities,ASSET,0.0,68629.01,CR entry — Investment Securities,Commercial Banking
+800120,JB-000061,2025-07-27,2025-07,1000,Cash on Hand,ASSET,51076.3,0.0,DR entry — Cash on Hand,Wealth Management
+800121,JB-000061,2025-07-27,2025-07,2100,Member Deposits,LIABILITY,0.0,51076.3,CR entry — Member Deposits,Wealth Management
+800122,JB-000062,2026-03-27,2026-03,3100,Retained Earnings,EQUITY,40496.97,0.0,DR entry — Retained Earnings,Wealth Management
+800123,JB-000062,2026-03-27,2026-03,1000,Cash on Hand,ASSET,0.0,40496.97,CR entry — Cash on Hand,Wealth Management
+800124,JB-000063,2025-12-08,2025-12,1000,Cash on Hand,ASSET,285951.32,0.0,DR entry — Cash on Hand,Insurance Solutions
+800125,JB-000063,2025-12-08,2025-12,2100,Member Deposits,LIABILITY,0.0,285951.32,CR entry — Member Deposits,Insurance Solutions
+800126,JB-000064,2025-08-27,2025-08,5400,Community Impact Contributions,EXPENSE,62933.06,0.0,DR entry — Community Impact Contributions,Community Impact
+800127,JB-000064,2025-08-27,2025-08,1000,Cash on Hand,ASSET,0.0,62933.06,CR entry — Cash on Hand,Community Impact
+800128,JB-000065,2025-12-15,2025-12,3000,Member Equity Shares,EQUITY,21877.24,0.0,DR entry — Member Equity Shares,Retail Banking
+800129,JB-000065,2025-12-15,2025-12,1400,Premises & Equipment,ASSET,0.0,21877.24,CR entry — Premises & Equipment,Retail Banking
+800130,JB-000066,2026-01-26,2026-01,1000,Cash on Hand,ASSET,336564.66,0.0,DR entry — Cash on Hand,Wealth Management
+800131,JB-000066,2026-01-26,2026-01,2100,Member Deposits,LIABILITY,0.0,336564.66,CR entry — Member Deposits,Wealth Management
+800132,JB-000067,2026-03-25,2026-03,1200,Member Loans Receivable,ASSET,52645.06,0.0,DR entry — Member Loans Receivable,Community Impact
+800133,JB-000067,2026-03-25,2026-03,2100,Member Deposits,LIABILITY,0.0,52645.06,CR entry — Member Deposits,Community Impact
+800134,JB-000068,2025-11-16,2025-11,5300,Technology & Operations,EXPENSE,5580.23,0.0,DR entry — Technology & Operations,Retail Banking
+800135,JB-000068,2025-11-16,2025-11,4000,Interest Income,REVENUE,0.0,5580.23,CR entry — Interest Income,Retail Banking
+800136,JB-000069,2025-09-27,2025-09,5200,Occupancy & Branch Operations,EXPENSE,92175.85,0.0,DR entry — Occupancy & Branch Operations,Community Impact
+800137,JB-000069,2025-09-27,2025-09,1100,Investment Securities,ASSET,0.0,92175.85,CR entry — Investment Securities,Community Impact
+800138,JB-000070,2025-12-16,2025-12,4100,Fee Income,REVENUE,53460.68,0.0,DR entry — Fee Income,Member Experience
+800139,JB-000070,2025-12-16,2025-12,2300,Borrowings from Central 1,LIABILITY,0.0,53460.68,CR entry — Borrowings from Central 1,Member Experience
+800140,JB-000071,2025-09-05,2025-09,1000,Cash on Hand,ASSET,129291.59,0.0,DR entry — Cash on Hand,People & Culture
+800141,JB-000071,2025-09-05,2025-09,2100,Member Deposits,LIABILITY,0.0,129291.59,CR entry — Member Deposits,People & Culture
+800142,JB-000072,2026-03-02,2026-03,5200,Occupancy & Branch Operations,EXPENSE,18053.74,0.0,DR entry — Occupancy & Branch Operations,Technology
+800143,JB-000072,2026-03-02,2026-03,3100,Retained Earnings,EQUITY,0.0,18053.74,CR entry — Retained Earnings,Technology
+800144,JB-000073,2025-05-28,2025-05,1000,Cash on Hand,ASSET,304884.94,0.0,DR entry — Cash on Hand,Community Impact
+800145,JB-000073,2025-05-28,2025-05,2100,Member Deposits,LIABILITY,0.0,304884.94,CR entry — Member Deposits,Community Impact
+800146,JB-000074,2025-06-14,2025-06,2100,Member Deposits,LIABILITY,28583.68,0.0,DR entry — Member Deposits,Community Impact
+800147,JB-000074,2025-06-14,2025-06,1200,Member Loans Receivable,ASSET,0.0,28583.68,CR entry — Member Loans Receivable,Community Impact
+800148,JB-000075,2025-08-04,2025-08,1300,Member Mortgages Receivable,ASSET,50791.12,0.0,DR entry — Member Mortgages Receivable,Finance & Treasury
+800149,JB-000075,2025-08-04,2025-08,1000,Cash on Hand,ASSET,0.0,50791.12,CR entry — Cash on Hand,Finance & Treasury
+800150,JB-000076,2025-06-17,2025-06,1000,Cash on Hand,ASSET,306440.53,0.0,DR entry — Cash on Hand,Technology
+800151,JB-000076,2025-06-17,2025-06,2100,Member Deposits,LIABILITY,0.0,306440.53,CR entry — Member Deposits,Technology
+800152,JB-000077,2026-02-14,2026-02,2100,Member Deposits,LIABILITY,10191.31,0.0,DR entry — Member Deposits,Wealth Management
+800153,JB-000077,2026-02-14,2026-02,5300,Technology & Operations,EXPENSE,0.0,10191.31,CR entry — Technology & Operations,Wealth Management
+800154,JB-000078,2025-11-12,2025-11,5400,Community Impact Contributions,EXPENSE,29662.27,0.0,DR entry — Community Impact Contributions,Finance & Treasury
+800155,JB-000078,2025-11-12,2025-11,3000,Member Equity Shares,EQUITY,0.0,29662.27,CR entry — Member Equity Shares,Finance & Treasury
+800156,JB-000079,2025-08-31,2025-08,2100,Member Deposits,LIABILITY,28228.9,0.0,DR entry — Member Deposits,Member Experience
+800157,JB-000079,2025-08-31,2025-08,3100,Retained Earnings,EQUITY,0.0,28228.9,CR entry — Retained Earnings,Member Experience
+800158,JB-000080,2025-12-10,2025-12,1000,Cash on Hand,ASSET,157606.25,0.0,DR entry — Cash on Hand,Retail Banking
+800159,JB-000080,2025-12-10,2025-12,2100,Member Deposits,LIABILITY,0.0,157606.25,CR entry — Member Deposits,Retail Banking
+800160,JB-000081,2026-04-22,2026-04,5200,Occupancy & Branch Operations,EXPENSE,33948.61,0.0,DR entry — Occupancy & Branch Operations,Community Impact
+800161,JB-000081,2026-04-22,2026-04,5000,Interest Expense,EXPENSE,0.0,33948.61,CR entry — Interest Expense,Community Impact
+800162,JB-000082,2026-02-14,2026-02,1000,Cash on Hand,ASSET,42799.42,0.0,DR entry — Cash on Hand,Wealth Management
+800163,JB-000082,2026-02-14,2026-02,2100,Member Deposits,LIABILITY,0.0,42799.42,CR entry — Member Deposits,Wealth Management
+800164,JB-000083,2025-07-24,2025-07,1000,Cash on Hand,ASSET,172072.62,0.0,DR entry — Cash on Hand,Retail Banking
+800165,JB-000083,2025-07-24,2025-07,2100,Member Deposits,LIABILITY,0.0,172072.62,CR entry — Member Deposits,Retail Banking
+800166,JB-000084,2025-06-27,2025-06,4100,Fee Income,REVENUE,20734.13,0.0,DR entry — Fee Income,Wealth Management
+800167,JB-000084,2025-06-27,2025-06,3100,Retained Earnings,EQUITY,0.0,20734.13,CR entry — Retained Earnings,Wealth Management
+800168,JB-000085,2025-09-30,2025-09,1400,Premises & Equipment,ASSET,93581.9,0.0,DR entry — Premises & Equipment,People & Culture
+800169,JB-000085,2025-09-30,2025-09,1300,Member Mortgages Receivable,ASSET,0.0,93581.9,CR entry — Member Mortgages Receivable,People & Culture
+800170,JB-000086,2025-07-02,2025-07,1000,Cash on Hand,ASSET,131265.56,0.0,DR entry — Cash on Hand,Finance & Treasury
+800171,JB-000086,2025-07-02,2025-07,2100,Member Deposits,LIABILITY,0.0,131265.56,CR entry — Member Deposits,Finance & Treasury
+800172,JB-000087,2025-07-25,2025-07,1000,Cash on Hand,ASSET,121078.72,0.0,DR entry — Cash on Hand,People & Culture
+800173,JB-000087,2025-07-25,2025-07,2100,Member Deposits,LIABILITY,0.0,121078.72,CR entry — Member Deposits,People & Culture
+800174,JB-000088,2026-02-15,2026-02,1000,Cash on Hand,ASSET,164678.44,0.0,DR entry — Cash on Hand,People & Culture
+800175,JB-000088,2026-02-15,2026-02,2100,Member Deposits,LIABILITY,0.0,164678.44,CR entry — Member Deposits,People & Culture
+800176,JB-000089,2025-11-18,2025-11,1200,Member Loans Receivable,ASSET,74064.62,0.0,DR entry — Member Loans Receivable,Commercial Banking
+800177,JB-000089,2025-11-18,2025-11,5400,Community Impact Contributions,EXPENSE,0.0,74064.62,CR entry — Community Impact Contributions,Commercial Banking
+800178,JB-000090,2025-11-01,2025-11,3000,Member Equity Shares,EQUITY,16200.36,0.0,DR entry — Member Equity Shares,Technology
+800179,JB-000090,2025-11-01,2025-11,2300,Borrowings from Central 1,LIABILITY,0.0,16200.36,CR entry — Borrowings from Central 1,Technology
+800180,JB-000091,2025-11-11,2025-11,4000,Interest Income,REVENUE,38440.82,0.0,DR entry — Interest Income,Wealth Management
+800181,JB-000091,2025-11-11,2025-11,5200,Occupancy & Branch Operations,EXPENSE,0.0,38440.82,CR entry — Occupancy & Branch Operations,Wealth Management
+800182,JB-000092,2026-01-18,2026-01,1000,Cash on Hand,ASSET,174182.56,0.0,DR entry — Cash on Hand,Risk & Compliance
+800183,JB-000092,2026-01-18,2026-01,2100,Member Deposits,LIABILITY,0.0,174182.56,CR entry — Member Deposits,Risk & Compliance
+800184,JB-000093,2025-11-21,2025-11,5000,Interest Expense,EXPENSE,20419.96,0.0,DR entry — Interest Expense,People & Culture
+800185,JB-000093,2025-11-21,2025-11,4200,Insurance Commission Revenue,REVENUE,0.0,20419.96,CR entry — Insurance Commission Revenue,People & Culture
+800186,JB-000094,2026-04-27,2026-04,1400,Premises & Equipment,ASSET,25607.85,0.0,DR entry — Premises & Equipment,Commercial Banking
+800187,JB-000094,2026-04-27,2026-04,5000,Interest Expense,EXPENSE,0.0,25607.85,CR entry — Interest Expense,Commercial Banking
+800188,JB-000095,2026-01-08,2026-01,1000,Cash on Hand,ASSET,189913.67,0.0,DR entry — Cash on Hand,Member Experience
+800189,JB-000095,2026-01-08,2026-01,2100,Member Deposits,LIABILITY,0.0,189913.67,CR entry — Member Deposits,Member Experience
+800190,JB-000096,2025-08-07,2025-08,1000,Cash on Hand,ASSET,186196.48,0.0,DR entry — Cash on Hand,Commercial Banking
+800191,JB-000096,2025-08-07,2025-08,2100,Member Deposits,LIABILITY,0.0,186196.48,CR entry — Member Deposits,Commercial Banking
+800192,JB-000097,2026-03-16,2026-03,1000,Cash on Hand,ASSET,287933.02,0.0,DR entry — Cash on Hand,Retail Banking
+800193,JB-000097,2026-03-16,2026-03,2100,Member Deposits,LIABILITY,0.0,287933.02,CR entry — Member Deposits,Retail Banking
+800194,JB-000098,2025-11-10,2025-11,5000,Interest Expense,EXPENSE,9251.83,0.0,DR entry — Interest Expense,People & Culture
+800195,JB-000098,2025-11-10,2025-11,4000,Interest Income,REVENUE,0.0,9251.83,CR entry — Interest Income,People & Culture
+800196,JB-000099,2026-04-15,2026-04,5400,Community Impact Contributions,EXPENSE,20139.28,0.0,DR entry — Community Impact Contributions,Risk & Compliance
+800197,JB-000099,2026-04-15,2026-04,5300,Technology & Operations,EXPENSE,0.0,20139.28,CR entry — Technology & Operations,Risk & Compliance
+800198,JB-000100,2025-06-25,2025-06,4200,Insurance Commission Revenue,REVENUE,1246.34,0.0,DR entry — Insurance Commission Revenue,Community Impact
+800199,JB-000100,2025-06-25,2025-06,2100,Member Deposits,LIABILITY,0.0,1246.34,CR entry — Member Deposits,Community Impact
+800200,JB-000101,2025-07-31,2025-07,4000,Interest Income,REVENUE,79169.35,0.0,DR entry — Interest Income,People & Culture
+800201,JB-000101,2025-07-31,2025-07,5000,Interest Expense,EXPENSE,0.0,79169.35,CR entry — Interest Expense,People & Culture
+800202,JB-000102,2026-01-28,2026-01,4000,Interest Income,REVENUE,3802.71,0.0,DR entry — Interest Income,Insurance Solutions
+800203,JB-000102,2026-01-28,2026-01,1000,Cash on Hand,ASSET,0.0,3802.71,CR entry — Cash on Hand,Insurance Solutions
+800204,JB-000103,2026-04-29,2026-04,3000,Member Equity Shares,EQUITY,1935.42,0.0,DR entry — Member Equity Shares,Insurance Solutions
+800205,JB-000103,2026-04-29,2026-04,4000,Interest Income,REVENUE,0.0,1935.42,CR entry — Interest Income,Insurance Solutions
+800206,JB-000104,2026-02-13,2026-02,3000,Member Equity Shares,EQUITY,7734.11,0.0,DR entry — Member Equity Shares,Insurance Solutions
+800207,JB-000104,2026-02-13,2026-02,4100,Fee Income,REVENUE,0.0,7734.11,CR entry — Fee Income,Insurance Solutions
+800208,JB-000105,2025-05-31,2025-05,1300,Member Mortgages Receivable,ASSET,31515.93,0.0,DR entry — Member Mortgages Receivable,Insurance Solutions
+800209,JB-000105,2025-05-31,2025-05,1400,Premises & Equipment,ASSET,0.0,31515.93,CR entry — Premises & Equipment,Insurance Solutions
+800210,JB-000106,2025-09-08,2025-09,2100,Member Deposits,LIABILITY,8235.74,0.0,DR entry — Member Deposits,Technology
+800211,JB-000106,2025-09-08,2025-09,3100,Retained Earnings,EQUITY,0.0,8235.74,CR entry — Retained Earnings,Technology
+800212,JB-000107,2026-05-09,2026-05,5400,Community Impact Contributions,EXPENSE,10488.3,0.0,DR entry — Community Impact Contributions,Member Experience
+800213,JB-000107,2026-05-09,2026-05,1400,Premises & Equipment,ASSET,0.0,10488.3,CR entry — Premises & Equipment,Member Experience
+800214,JB-000108,2025-06-17,2025-06,2100,Member Deposits,LIABILITY,93910.46,0.0,DR entry — Member Deposits,People & Culture
+800215,JB-000108,2025-06-17,2025-06,5300,Technology & Operations,EXPENSE,0.0,93910.46,CR entry — Technology & Operations,People & Culture
+800216,JB-000109,2025-11-16,2025-11,4000,Interest Income,REVENUE,30363.28,0.0,DR entry — Interest Income,People & Culture
+800217,JB-000109,2025-11-16,2025-11,4100,Fee Income,REVENUE,0.0,30363.28,CR entry — Fee Income,People & Culture
+800218,JB-000110,2025-11-09,2025-11,1000,Cash on Hand,ASSET,415275.57,0.0,DR entry — Cash on Hand,People & Culture
+800219,JB-000110,2025-11-09,2025-11,2100,Member Deposits,LIABILITY,0.0,415275.57,CR entry — Member Deposits,People & Culture
+800220,JB-000111,2026-01-27,2026-01,1000,Cash on Hand,ASSET,452391.94,0.0,DR entry — Cash on Hand,People & Culture
+800221,JB-000111,2026-01-27,2026-01,2100,Member Deposits,LIABILITY,0.0,452391.94,CR entry — Member Deposits,People & Culture
+800222,JB-000112,2025-10-13,2025-10,1000,Cash on Hand,ASSET,369716.09,0.0,DR entry — Cash on Hand,Member Experience
+800223,JB-000112,2025-10-13,2025-10,2100,Member Deposits,LIABILITY,0.0,369716.09,CR entry — Member Deposits,Member Experience
+800224,JB-000113,2025-06-22,2025-06,1000,Cash on Hand,ASSET,263556.59,0.0,DR entry — Cash on Hand,Commercial Banking
+800225,JB-000113,2025-06-22,2025-06,2100,Member Deposits,LIABILITY,0.0,263556.59,CR entry — Member Deposits,Commercial Banking
+800226,JB-000114,2026-04-21,2026-04,5300,Technology & Operations,EXPENSE,93202.82,0.0,DR entry — Technology & Operations,Finance & Treasury
+800227,JB-000114,2026-04-21,2026-04,3100,Retained Earnings,EQUITY,0.0,93202.82,CR entry — Retained Earnings,Finance & Treasury
+800228,JB-000115,2026-02-10,2026-02,1000,Cash on Hand,ASSET,635733.54,0.0,DR entry — Cash on Hand,People & Culture
+800229,JB-000115,2026-02-10,2026-02,2100,Member Deposits,LIABILITY,0.0,635733.54,CR entry — Member Deposits,People & Culture
+800230,JB-000116,2025-11-15,2025-11,1000,Cash on Hand,ASSET,196006.58,0.0,DR entry — Cash on Hand,Community Impact
+800231,JB-000116,2025-11-15,2025-11,2100,Member Deposits,LIABILITY,0.0,196006.58,CR entry — Member Deposits,Community Impact
+800232,JB-000117,2025-08-23,2025-08,3000,Member Equity Shares,EQUITY,49571.38,0.0,DR entry — Member Equity Shares,Technology
+800233,JB-000117,2025-08-23,2025-08,5300,Technology & Operations,EXPENSE,0.0,49571.38,CR entry — Technology & Operations,Technology
+800234,JB-000118,2026-04-02,2026-04,2200,Term Deposits,LIABILITY,44195.94,0.0,DR entry — Term Deposits,Insurance Solutions
+800235,JB-000118,2026-04-02,2026-04,1000,Cash on Hand,ASSET,0.0,44195.94,CR entry — Cash on Hand,Insurance Solutions
+800236,JB-000119,2026-02-19,2026-02,1400,Premises & Equipment,ASSET,20268.62,0.0,DR entry — Premises & Equipment,Member Experience
+800237,JB-000119,2026-02-19,2026-02,5300,Technology & Operations,EXPENSE,0.0,20268.62,CR entry — Technology & Operations,Member Experience
+800238,JB-000120,2026-01-31,2026-01,1400,Premises & Equipment,ASSET,34714.91,0.0,DR entry — Premises & Equipment,Technology
+800239,JB-000120,2026-01-31,2026-01,4000,Interest Income,REVENUE,0.0,34714.91,CR entry — Interest Income,Technology
+800240,JB-000121,2026-02-26,2026-02,2200,Term Deposits,LIABILITY,57741.66,0.0,DR entry — Term Deposits,Wealth Management
+800241,JB-000121,2026-02-26,2026-02,1400,Premises & Equipment,ASSET,0.0,57741.66,CR entry — Premises & Equipment,Wealth Management
+800242,JB-000122,2025-08-01,2025-08,1100,Investment Securities,ASSET,26814.79,0.0,DR entry — Investment Securities,Member Experience
+800243,JB-000122,2025-08-01,2025-08,5400,Community Impact Contributions,EXPENSE,0.0,26814.79,CR entry — Community Impact Contributions,Member Experience
+800244,JB-000123,2025-08-25,2025-08,1400,Premises & Equipment,ASSET,91503.93,0.0,DR entry — Premises & Equipment,Risk & Compliance
+800245,JB-000123,2025-08-25,2025-08,3000,Member Equity Shares,EQUITY,0.0,91503.93,CR entry — Member Equity Shares,Risk & Compliance
+800246,JB-000124,2025-08-20,2025-08,1000,Cash on Hand,ASSET,71904.48,0.0,DR entry — Cash on Hand,Retail Banking
+800247,JB-000124,2025-08-20,2025-08,2100,Member Deposits,LIABILITY,0.0,71904.48,CR entry — Member Deposits,Retail Banking
+800248,JB-000125,2026-05-09,2026-05,1400,Premises & Equipment,ASSET,61006.08,0.0,DR entry — Premises & Equipment,People & Culture
+800249,JB-000125,2026-05-09,2026-05,5000,Interest Expense,EXPENSE,0.0,61006.08,CR entry — Interest Expense,People & Culture
+800250,JB-000126,2025-06-09,2025-06,3100,Retained Earnings,EQUITY,49006.21,0.0,DR entry — Retained Earnings,Community Impact
+800251,JB-000126,2025-06-09,2025-06,2300,Borrowings from Central 1,LIABILITY,0.0,49006.21,CR entry — Borrowings from Central 1,Community Impact
+800252,JB-000127,2026-05-09,2026-05,1000,Cash on Hand,ASSET,242879.92,0.0,DR entry — Cash on Hand,Wealth Management
+800253,JB-000127,2026-05-09,2026-05,2100,Member Deposits,LIABILITY,0.0,242879.92,CR entry — Member Deposits,Wealth Management
+800254,JB-000128,2025-08-08,2025-08,5300,Technology & Operations,EXPENSE,44861.83,0.0,DR entry — Technology & Operations,Retail Banking
+800255,JB-000128,2025-08-08,2025-08,1100,Investment Securities,ASSET,0.0,44861.83,CR entry — Investment Securities,Retail Banking
+800256,JB-000129,2026-03-22,2026-03,1000,Cash on Hand,ASSET,579774.72,0.0,DR entry — Cash on Hand,Member Experience
+800257,JB-000129,2026-03-22,2026-03,2100,Member Deposits,LIABILITY,0.0,579774.72,CR entry — Member Deposits,Member Experience
+800258,JB-000130,2025-06-09,2025-06,1000,Cash on Hand,ASSET,64962.18,0.0,DR entry — Cash on Hand,Insurance Solutions
+800259,JB-000130,2025-06-09,2025-06,2100,Member Deposits,LIABILITY,0.0,64962.18,CR entry — Member Deposits,Insurance Solutions
+800260,JB-000131,2025-07-11,2025-07,5000,Interest Expense,EXPENSE,19146.53,0.0,DR entry — Interest Expense,Wealth Management
+800261,JB-000131,2025-07-11,2025-07,5400,Community Impact Contributions,EXPENSE,0.0,19146.53,CR entry — Community Impact Contributions,Wealth Management
+800262,JB-000132,2026-04-29,2026-04,1000,Cash on Hand,ASSET,310217.75,0.0,DR entry — Cash on Hand,Insurance Solutions
+800263,JB-000132,2026-04-29,2026-04,2100,Member Deposits,LIABILITY,0.0,310217.75,CR entry — Member Deposits,Insurance Solutions
+800264,JB-000133,2026-02-24,2026-02,1000,Cash on Hand,ASSET,596863.34,0.0,DR entry — Cash on Hand,Technology
+800265,JB-000133,2026-02-24,2026-02,2100,Member Deposits,LIABILITY,0.0,596863.34,CR entry — Member Deposits,Technology
+800266,JB-000134,2025-11-27,2025-11,2200,Term Deposits,LIABILITY,59880.56,0.0,DR entry — Term Deposits,People & Culture
+800267,JB-000134,2025-11-27,2025-11,3100,Retained Earnings,EQUITY,0.0,59880.56,CR entry — Retained Earnings,People & Culture
+800268,JB-000135,2026-03-08,2026-03,5200,Occupancy & Branch Operations,EXPENSE,83507.77,0.0,DR entry — Occupancy & Branch Operations,Insurance Solutions
+800269,JB-000135,2026-03-08,2026-03,1200,Member Loans Receivable,ASSET,0.0,83507.77,CR entry — Member Loans Receivable,Insurance Solutions
+800270,JB-000136,2025-07-24,2025-07,1200,Member Loans Receivable,ASSET,67977.91,0.0,DR entry — Member Loans Receivable,Finance & Treasury
+800271,JB-000136,2025-07-24,2025-07,4100,Fee Income,REVENUE,0.0,67977.91,CR entry — Fee Income,Finance & Treasury
+800272,JB-000137,2025-07-23,2025-07,2100,Member Deposits,LIABILITY,60994.73,0.0,DR entry — Member Deposits,Insurance Solutions
+800273,JB-000137,2025-07-23,2025-07,2200,Term Deposits,LIABILITY,0.0,60994.73,CR entry — Term Deposits,Insurance Solutions
+800274,JB-000138,2025-12-31,2025-12,1000,Cash on Hand,ASSET,61666.26,0.0,DR entry — Cash on Hand,Member Experience
+800275,JB-000138,2025-12-31,2025-12,1400,Premises & Equipment,ASSET,0.0,61666.26,CR entry — Premises & Equipment,Member Experience
+800276,JB-000139,2025-11-28,2025-11,1000,Cash on Hand,ASSET,263262.57,0.0,DR entry — Cash on Hand,People & Culture
+800277,JB-000139,2025-11-28,2025-11,2100,Member Deposits,LIABILITY,0.0,263262.57,CR entry — Member Deposits,People & Culture
+800278,JB-000140,2025-11-23,2025-11,5200,Occupancy & Branch Operations,EXPENSE,10432.1,0.0,DR entry — Occupancy & Branch Operations,Wealth Management
+800279,JB-000140,2025-11-23,2025-11,1400,Premises & Equipment,ASSET,0.0,10432.1,CR entry — Premises & Equipment,Wealth Management
+800280,JB-000141,2025-11-25,2025-11,5100,Salaries & Benefits,EXPENSE,57909.27,0.0,DR entry — Salaries & Benefits,Finance & Treasury
+800281,JB-000141,2025-11-25,2025-11,4200,Insurance Commission Revenue,REVENUE,0.0,57909.27,CR entry — Insurance Commission Revenue,Finance & Treasury
+800282,JB-000142,2026-05-18,2026-05,1000,Cash on Hand,ASSET,219356.49,0.0,DR entry — Cash on Hand,Risk & Compliance
+800283,JB-000142,2026-05-18,2026-05,2100,Member Deposits,LIABILITY,0.0,219356.49,CR entry — Member Deposits,Risk & Compliance
+800284,JB-000143,2026-05-10,2026-05,1200,Member Loans Receivable,ASSET,44646.0,0.0,DR entry — Member Loans Receivable,Community Impact
+800285,JB-000143,2026-05-10,2026-05,5100,Salaries & Benefits,EXPENSE,0.0,44646.0,CR entry — Salaries & Benefits,Community Impact
+800286,JB-000144,2026-02-19,2026-02,5300,Technology & Operations,EXPENSE,77337.11,0.0,DR entry — Technology & Operations,Member Experience
+800287,JB-000144,2026-02-19,2026-02,1300,Member Mortgages Receivable,ASSET,0.0,77337.11,CR entry — Member Mortgages Receivable,Member Experience
+800288,JB-000145,2026-03-24,2026-03,1000,Cash on Hand,ASSET,54844.89,0.0,DR entry — Cash on Hand,People & Culture
+800289,JB-000145,2026-03-24,2026-03,2100,Member Deposits,LIABILITY,0.0,54844.89,CR entry — Member Deposits,People & Culture
+800290,JB-000146,2025-12-09,2025-12,5100,Salaries & Benefits,EXPENSE,51489.17,0.0,DR entry — Salaries & Benefits,Wealth Management
+800291,JB-000146,2025-12-09,2025-12,5200,Occupancy & Branch Operations,EXPENSE,0.0,51489.17,CR entry — Occupancy & Branch Operations,Wealth Management
+800292,JB-000147,2025-08-02,2025-08,1000,Cash on Hand,ASSET,37376.63,0.0,DR entry — Cash on Hand,Wealth Management
+800293,JB-000147,2025-08-02,2025-08,1300,Member Mortgages Receivable,ASSET,0.0,37376.63,CR entry — Member Mortgages Receivable,Wealth Management
+800294,JB-000148,2025-10-03,2025-10,1000,Cash on Hand,ASSET,71211.19,0.0,DR entry — Cash on Hand,Commercial Banking
+800295,JB-000148,2025-10-03,2025-10,1100,Investment Securities,ASSET,0.0,71211.19,CR entry — Investment Securities,Commercial Banking
+800296,JB-000149,2026-02-16,2026-02,1300,Member Mortgages Receivable,ASSET,68208.18,0.0,DR entry — Member Mortgages Receivable,Member Experience
+800297,JB-000149,2026-02-16,2026-02,4000,Interest Income,REVENUE,0.0,68208.18,CR entry — Interest Income,Member Experience
+800298,JB-000150,2025-09-26,2025-09,4000,Interest Income,REVENUE,65670.61,0.0,DR entry — Interest Income,Technology
+800299,JB-000150,2025-09-26,2025-09,5100,Salaries & Benefits,EXPENSE,0.0,65670.61,CR entry — Salaries & Benefits,Technology
+800300,JB-000151,2025-11-02,2025-11,1000,Cash on Hand,ASSET,276952.07,0.0,DR entry — Cash on Hand,Finance & Treasury
+800301,JB-000151,2025-11-02,2025-11,2100,Member Deposits,LIABILITY,0.0,276952.07,CR entry — Member Deposits,Finance & Treasury
+800302,JB-000152,2025-08-30,2025-08,1000,Cash on Hand,ASSET,249480.21,0.0,DR entry — Cash on Hand,Finance & Treasury
+800303,JB-000152,2025-08-30,2025-08,2100,Member Deposits,LIABILITY,0.0,249480.21,CR entry — Member Deposits,Finance & Treasury
+800304,JB-000153,2025-12-07,2025-12,5200,Occupancy & Branch Operations,EXPENSE,1799.1,0.0,DR entry — Occupancy & Branch Operations,Insurance Solutions
+800305,JB-000153,2025-12-07,2025-12,5300,Technology & Operations,EXPENSE,0.0,1799.1,CR entry — Technology & Operations,Insurance Solutions
+800306,JB-000154,2025-06-12,2025-06,1000,Cash on Hand,ASSET,176508.88,0.0,DR entry — Cash on Hand,Wealth Management
+800307,JB-000154,2025-06-12,2025-06,2100,Member Deposits,LIABILITY,0.0,176508.88,CR entry — Member Deposits,Wealth Management
+800308,JB-000155,2026-02-16,2026-02,1000,Cash on Hand,ASSET,242535.45,0.0,DR entry — Cash on Hand,Finance & Treasury
+800309,JB-000155,2026-02-16,2026-02,2100,Member Deposits,LIABILITY,0.0,242535.45,CR entry — Member Deposits,Finance & Treasury
+800310,JB-000156,2026-03-30,2026-03,1000,Cash on Hand,ASSET,462257.28,0.0,DR entry — Cash on Hand,Community Impact
+800311,JB-000156,2026-03-30,2026-03,2100,Member Deposits,LIABILITY,0.0,462257.28,CR entry — Member Deposits,Community Impact
+800312,JB-000157,2025-11-30,2025-11,1000,Cash on Hand,ASSET,528840.2,0.0,DR entry — Cash on Hand,Community Impact
+800313,JB-000157,2025-11-30,2025-11,2100,Member Deposits,LIABILITY,0.0,528840.2,CR entry — Member Deposits,Community Impact
+800314,JB-000158,2025-12-19,2025-12,1000,Cash on Hand,ASSET,580636.56,0.0,DR entry — Cash on Hand,Technology
+800315,JB-000158,2025-12-19,2025-12,2100,Member Deposits,LIABILITY,0.0,580636.56,CR entry — Member Deposits,Technology
+800316,JB-000159,2025-05-28,2025-05,2300,Borrowings from Central 1,LIABILITY,5092.94,0.0,DR entry — Borrowings from Central 1,Wealth Management
+800317,JB-000159,2025-05-28,2025-05,2200,Term Deposits,LIABILITY,0.0,5092.94,CR entry — Term Deposits,Wealth Management
+800318,JB-000160,2025-12-03,2025-12,1200,Member Loans Receivable,ASSET,16133.02,0.0,DR entry — Member Loans Receivable,Retail Banking
+800319,JB-000160,2025-12-03,2025-12,3000,Member Equity Shares,EQUITY,0.0,16133.02,CR entry — Member Equity Shares,Retail Banking
+800320,JB-000161,2026-04-14,2026-04,1000,Cash on Hand,ASSET,259937.52,0.0,DR entry — Cash on Hand,Community Impact
+800321,JB-000161,2026-04-14,2026-04,2100,Member Deposits,LIABILITY,0.0,259937.52,CR entry — Member Deposits,Community Impact
+800322,JB-000162,2026-01-10,2026-01,1000,Cash on Hand,ASSET,279835.57,0.0,DR entry — Cash on Hand,People & Culture
+800323,JB-000162,2026-01-10,2026-01,2100,Member Deposits,LIABILITY,0.0,279835.57,CR entry — Member Deposits,People & Culture
+800324,JB-000163,2026-02-13,2026-02,1100,Investment Securities,ASSET,61878.5,0.0,DR entry — Investment Securities,People & Culture
+800325,JB-000163,2026-02-13,2026-02,2200,Term Deposits,LIABILITY,0.0,61878.5,CR entry — Term Deposits,People & Culture
+800326,JB-000164,2025-07-11,2025-07,1000,Cash on Hand,ASSET,66344.25,0.0,DR entry — Cash on Hand,Commercial Banking
+800327,JB-000164,2025-07-11,2025-07,2100,Member Deposits,LIABILITY,0.0,66344.25,CR entry — Member Deposits,Commercial Banking
+800328,JB-000165,2025-05-29,2025-05,1000,Cash on Hand,ASSET,102504.75,0.0,DR entry — Cash on Hand,Retail Banking
+800329,JB-000165,2025-05-29,2025-05,2100,Member Deposits,LIABILITY,0.0,102504.75,CR entry — Member Deposits,Retail Banking
+800330,JB-000166,2025-10-05,2025-10,1200,Member Loans Receivable,ASSET,52121.24,0.0,DR entry — Member Loans Receivable,Community Impact
+800331,JB-000166,2025-10-05,2025-10,2100,Member Deposits,LIABILITY,0.0,52121.24,CR entry — Member Deposits,Community Impact
+800332,JB-000167,2025-09-24,2025-09,5200,Occupancy & Branch Operations,EXPENSE,51573.32,0.0,DR entry — Occupancy & Branch Operations,Insurance Solutions
+800333,JB-000167,2025-09-24,2025-09,1100,Investment Securities,ASSET,0.0,51573.32,CR entry — Investment Securities,Insurance Solutions
+800334,JB-000168,2026-01-18,2026-01,1200,Member Loans Receivable,ASSET,3229.29,0.0,DR entry — Member Loans Receivable,Technology
+800335,JB-000168,2026-01-18,2026-01,2300,Borrowings from Central 1,LIABILITY,0.0,3229.29,CR entry — Borrowings from Central 1,Technology
+800336,JB-000169,2025-07-10,2025-07,1000,Cash on Hand,ASSET,149545.57,0.0,DR entry — Cash on Hand,Finance & Treasury
+800337,JB-000169,2025-07-10,2025-07,2100,Member Deposits,LIABILITY,0.0,149545.57,CR entry — Member Deposits,Finance & Treasury
+800338,JB-000170,2025-09-24,2025-09,1000,Cash on Hand,ASSET,65199.68,0.0,DR entry — Cash on Hand,Insurance Solutions
+800339,JB-000170,2025-09-24,2025-09,2100,Member Deposits,LIABILITY,0.0,65199.68,CR entry — Member Deposits,Insurance Solutions
+800340,JB-000171,2025-11-14,2025-11,4200,Insurance Commission Revenue,REVENUE,93443.22,0.0,DR entry — Insurance Commission Revenue,Wealth Management
+800341,JB-000171,2025-11-14,2025-11,3000,Member Equity Shares,EQUITY,0.0,93443.22,CR entry — Member Equity Shares,Wealth Management
+800342,JB-000172,2025-06-04,2025-06,4100,Fee Income,REVENUE,71106.9,0.0,DR entry — Fee Income,Wealth Management
+800343,JB-000172,2025-06-04,2025-06,1200,Member Loans Receivable,ASSET,0.0,71106.9,CR entry — Member Loans Receivable,Wealth Management
+800344,JB-000173,2026-03-12,2026-03,5300,Technology & Operations,EXPENSE,78207.07,0.0,DR entry — Technology & Operations,People & Culture
+800345,JB-000173,2026-03-12,2026-03,2300,Borrowings from Central 1,LIABILITY,0.0,78207.07,CR entry — Borrowings from Central 1,People & Culture
+800346,JB-000174,2025-08-10,2025-08,4000,Interest Income,REVENUE,47149.15,0.0,DR entry — Interest Income,Commercial Banking
+800347,JB-000174,2025-08-10,2025-08,2100,Member Deposits,LIABILITY,0.0,47149.15,CR entry — Member Deposits,Commercial Banking
+800348,JB-000175,2025-12-06,2025-12,1000,Cash on Hand,ASSET,90074.89,0.0,DR entry — Cash on Hand,Technology
+800349,JB-000175,2025-12-06,2025-12,2100,Member Deposits,LIABILITY,0.0,90074.89,CR entry — Member Deposits,Technology
+800350,JB-000176,2025-11-15,2025-11,5300,Technology & Operations,EXPENSE,8135.22,0.0,DR entry — Technology & Operations,Finance & Treasury
+800351,JB-000176,2025-11-15,2025-11,4100,Fee Income,REVENUE,0.0,8135.22,CR entry — Fee Income,Finance & Treasury
+800352,JB-000177,2025-10-02,2025-10,1000,Cash on Hand,ASSET,161119.66,0.0,DR entry — Cash on Hand,Insurance Solutions
+800353,JB-000177,2025-10-02,2025-10,2100,Member Deposits,LIABILITY,0.0,161119.66,CR entry — Member Deposits,Insurance Solutions
+800354,JB-000178,2026-03-26,2026-03,2100,Member Deposits,LIABILITY,70982.88,0.0,DR entry — Member Deposits,Retail Banking
+800355,JB-000178,2026-03-26,2026-03,3100,Retained Earnings,EQUITY,0.0,70982.88,CR entry — Retained Earnings,Retail Banking
+800356,JB-000179,2025-11-17,2025-11,2100,Member Deposits,LIABILITY,56143.78,0.0,DR entry — Member Deposits,Insurance Solutions
+800357,JB-000179,2025-11-17,2025-11,5100,Salaries & Benefits,EXPENSE,0.0,56143.78,CR entry — Salaries & Benefits,Insurance Solutions
+800358,JB-000180,2025-08-15,2025-08,5300,Technology & Operations,EXPENSE,10969.47,0.0,DR entry — Technology & Operations,Wealth Management
+800359,JB-000180,2025-08-15,2025-08,5200,Occupancy & Branch Operations,EXPENSE,0.0,10969.47,CR entry — Occupancy & Branch Operations,Wealth Management
+800360,JB-000181,2026-02-20,2026-02,1000,Cash on Hand,ASSET,205140.94,0.0,DR entry — Cash on Hand,Member Experience
+800361,JB-000181,2026-02-20,2026-02,2100,Member Deposits,LIABILITY,0.0,205140.94,CR entry — Member Deposits,Member Experience
+800362,JB-000182,2026-04-02,2026-04,1000,Cash on Hand,ASSET,105124.35,0.0,DR entry — Cash on Hand,Wealth Management
+800363,JB-000182,2026-04-02,2026-04,2100,Member Deposits,LIABILITY,0.0,105124.35,CR entry — Member Deposits,Wealth Management
+800364,JB-000183,2026-04-11,2026-04,1000,Cash on Hand,ASSET,16527.66,0.0,DR entry — Cash on Hand,Finance & Treasury
+800365,JB-000183,2026-04-11,2026-04,2100,Member Deposits,LIABILITY,0.0,16527.66,CR entry — Member Deposits,Finance & Treasury
+800366,JB-000184,2026-01-08,2026-01,1000,Cash on Hand,ASSET,592346.65,0.0,DR entry — Cash on Hand,Member Experience
+800367,JB-000184,2026-01-08,2026-01,2100,Member Deposits,LIABILITY,0.0,592346.65,CR entry — Member Deposits,Member Experience
+800368,JB-000185,2026-01-08,2026-01,3100,Retained Earnings,EQUITY,42503.53,0.0,DR entry — Retained Earnings,Finance & Treasury
+800369,JB-000185,2026-01-08,2026-01,3000,Member Equity Shares,EQUITY,0.0,42503.53,CR entry — Member Equity Shares,Finance & Treasury
+800370,JB-000186,2025-10-24,2025-10,4000,Interest Income,REVENUE,9882.36,0.0,DR entry — Interest Income,Community Impact
+800371,JB-000186,2025-10-24,2025-10,2100,Member Deposits,LIABILITY,0.0,9882.36,CR entry — Member Deposits,Community Impact
+800372,JB-000187,2025-09-12,2025-09,1000,Cash on Hand,ASSET,316622.43,0.0,DR entry — Cash on Hand,Member Experience
+800373,JB-000187,2025-09-12,2025-09,2100,Member Deposits,LIABILITY,0.0,316622.43,CR entry — Member Deposits,Member Experience
+800374,JB-000188,2025-12-18,2025-12,2300,Borrowings from Central 1,LIABILITY,15966.88,0.0,DR entry — Borrowings from Central 1,Commercial Banking
+800375,JB-000188,2025-12-18,2025-12,4000,Interest Income,REVENUE,0.0,15966.88,CR entry — Interest Income,Commercial Banking
+800376,JB-000189,2025-07-30,2025-07,1000,Cash on Hand,ASSET,198473.4,0.0,DR entry — Cash on Hand,Community Impact
+800377,JB-000189,2025-07-30,2025-07,2100,Member Deposits,LIABILITY,0.0,198473.4,CR entry — Member Deposits,Community Impact
+800378,JB-000190,2026-04-06,2026-04,1000,Cash on Hand,ASSET,182468.93,0.0,DR entry — Cash on Hand,Community Impact
+800379,JB-000190,2026-04-06,2026-04,2100,Member Deposits,LIABILITY,0.0,182468.93,CR entry — Member Deposits,Community Impact
+800380,JB-000191,2025-12-05,2025-12,3000,Member Equity Shares,EQUITY,82269.26,0.0,DR entry — Member Equity Shares,People & Culture
+800381,JB-000191,2025-12-05,2025-12,4100,Fee Income,REVENUE,0.0,82269.26,CR entry — Fee Income,People & Culture
+800382,JB-000192,2026-02-10,2026-02,1000,Cash on Hand,ASSET,231528.29,0.0,DR entry — Cash on Hand,Insurance Solutions
+800383,JB-000192,2026-02-10,2026-02,2100,Member Deposits,LIABILITY,0.0,231528.29,CR entry — Member Deposits,Insurance Solutions
+800384,JB-000193,2026-01-01,2026-01,1000,Cash on Hand,ASSET,353777.49,0.0,DR entry — Cash on Hand,Technology
+800385,JB-000193,2026-01-01,2026-01,2100,Member Deposits,LIABILITY,0.0,353777.49,CR entry — Member Deposits,Technology
+800386,JB-000194,2026-05-09,2026-05,1100,Investment Securities,ASSET,70165.93,0.0,DR entry — Investment Securities,Finance & Treasury
+800387,JB-000194,2026-05-09,2026-05,3100,Retained Earnings,EQUITY,0.0,70165.93,CR entry — Retained Earnings,Finance & Treasury
+800388,JB-000195,2026-03-09,2026-03,3100,Retained Earnings,EQUITY,21647.35,0.0,DR entry — Retained Earnings,Community Impact
+800389,JB-000195,2026-03-09,2026-03,5000,Interest Expense,EXPENSE,0.0,21647.35,CR entry — Interest Expense,Community Impact
+800390,JB-000196,2026-02-11,2026-02,3100,Retained Earnings,EQUITY,33428.76,0.0,DR entry — Retained Earnings,Risk & Compliance
+800391,JB-000196,2026-02-11,2026-02,5300,Technology & Operations,EXPENSE,0.0,33428.76,CR entry — Technology & Operations,Risk & Compliance
+800392,JB-000197,2026-02-19,2026-02,2300,Borrowings from Central 1,LIABILITY,40166.14,0.0,DR entry — Borrowings from Central 1,Technology
+800393,JB-000197,2026-02-19,2026-02,1000,Cash on Hand,ASSET,0.0,40166.14,CR entry — Cash on Hand,Technology
+800394,JB-000198,2025-11-28,2025-11,1000,Cash on Hand,ASSET,611724.63,0.0,DR entry — Cash on Hand,Community Impact
+800395,JB-000198,2025-11-28,2025-11,2100,Member Deposits,LIABILITY,0.0,611724.63,CR entry — Member Deposits,Community Impact
+800396,JB-000199,2025-11-24,2025-11,1000,Cash on Hand,ASSET,22622.84,0.0,DR entry — Cash on Hand,Wealth Management
+800397,JB-000199,2025-11-24,2025-11,1300,Member Mortgages Receivable,ASSET,0.0,22622.84,CR entry — Member Mortgages Receivable,Wealth Management
+800398,JB-000200,2025-12-13,2025-12,5200,Occupancy & Branch Operations,EXPENSE,41508.66,0.0,DR entry — Occupancy & Branch Operations,Insurance Solutions
+800399,JB-000200,2025-12-13,2025-12,2100,Member Deposits,LIABILITY,0.0,41508.66,CR entry — Member Deposits,Insurance Solutions
+800400,JB-000201,2026-03-01,2026-03,1000,Cash on Hand,ASSET,64921.76,0.0,DR entry — Cash on Hand,Insurance Solutions
+800401,JB-000201,2026-03-01,2026-03,2100,Member Deposits,LIABILITY,0.0,64921.76,CR entry — Member Deposits,Insurance Solutions
+800402,JB-000202,2026-01-15,2026-01,1000,Cash on Hand,ASSET,411262.33,0.0,DR entry — Cash on Hand,Commercial Banking
+800403,JB-000202,2026-01-15,2026-01,2100,Member Deposits,LIABILITY,0.0,411262.33,CR entry — Member Deposits,Commercial Banking
+800404,JB-000203,2025-11-06,2025-11,3100,Retained Earnings,EQUITY,9413.56,0.0,DR entry — Retained Earnings,Commercial Banking
+800405,JB-000203,2025-11-06,2025-11,1000,Cash on Hand,ASSET,0.0,9413.56,CR entry — Cash on Hand,Commercial Banking
+800406,JB-000204,2026-04-28,2026-04,1400,Premises & Equipment,ASSET,59690.43,0.0,DR entry — Premises & Equipment,Commercial Banking
+800407,JB-000204,2026-04-28,2026-04,5100,Salaries & Benefits,EXPENSE,0.0,59690.43,CR entry — Salaries & Benefits,Commercial Banking
+800408,JB-000205,2025-08-31,2025-08,5400,Community Impact Contributions,EXPENSE,32548.68,0.0,DR entry — Community Impact Contributions,Wealth Management
+800409,JB-000205,2025-08-31,2025-08,5200,Occupancy & Branch Operations,EXPENSE,0.0,32548.68,CR entry — Occupancy & Branch Operations,Wealth Management
+800410,JB-000206,2025-11-19,2025-11,1000,Cash on Hand,ASSET,165580.27,0.0,DR entry — Cash on Hand,Commercial Banking
+800411,JB-000206,2025-11-19,2025-11,2100,Member Deposits,LIABILITY,0.0,165580.27,CR entry — Member Deposits,Commercial Banking
+800412,JB-000207,2026-03-03,2026-03,5000,Interest Expense,EXPENSE,8887.86,0.0,DR entry — Interest Expense,People & Culture
+800413,JB-000207,2026-03-03,2026-03,1400,Premises & Equipment,ASSET,0.0,8887.86,CR entry — Premises & Equipment,People & Culture
+800414,JB-000208,2025-06-27,2025-06,5100,Salaries & Benefits,EXPENSE,6062.15,0.0,DR entry — Salaries & Benefits,People & Culture
+800415,JB-000208,2025-06-27,2025-06,5200,Occupancy & Branch Operations,EXPENSE,0.0,6062.15,CR entry — Occupancy & Branch Operations,People & Culture
+800416,JB-000209,2025-07-15,2025-07,1000,Cash on Hand,ASSET,319299.3,0.0,DR entry — Cash on Hand,Technology
+800417,JB-000209,2025-07-15,2025-07,2100,Member Deposits,LIABILITY,0.0,319299.3,CR entry — Member Deposits,Technology
+800418,JB-000210,2026-04-18,2026-04,1000,Cash on Hand,ASSET,35949.69,0.0,DR entry — Cash on Hand,Community Impact
+800419,JB-000210,2026-04-18,2026-04,2100,Member Deposits,LIABILITY,0.0,35949.69,CR entry — Member Deposits,Community Impact
+800420,JB-000211,2025-12-29,2025-12,1300,Member Mortgages Receivable,ASSET,90375.2,0.0,DR entry — Member Mortgages Receivable,Retail Banking
+800421,JB-000211,2025-12-29,2025-12,4100,Fee Income,REVENUE,0.0,90375.2,CR entry — Fee Income,Retail Banking
+800422,JB-000212,2026-03-30,2026-03,3100,Retained Earnings,EQUITY,73778.08,0.0,DR entry — Retained Earnings,Technology
+800423,JB-000212,2026-03-30,2026-03,3000,Member Equity Shares,EQUITY,0.0,73778.08,CR entry — Member Equity Shares,Technology
+800424,JB-000213,2026-05-16,2026-05,2300,Borrowings from Central 1,LIABILITY,88621.49,0.0,DR entry — Borrowings from Central 1,Commercial Banking
+800425,JB-000213,2026-05-16,2026-05,4100,Fee Income,REVENUE,0.0,88621.49,CR entry — Fee Income,Commercial Banking
+800426,JB-000214,2026-04-15,2026-04,1200,Member Loans Receivable,ASSET,30490.56,0.0,DR entry — Member Loans Receivable,Finance & Treasury
+800427,JB-000214,2026-04-15,2026-04,3000,Member Equity Shares,EQUITY,0.0,30490.56,CR entry — Member Equity Shares,Finance & Treasury
+800428,JB-000215,2025-11-01,2025-11,2300,Borrowings from Central 1,LIABILITY,17426.37,0.0,DR entry — Borrowings from Central 1,Technology
+800429,JB-000215,2025-11-01,2025-11,5300,Technology & Operations,EXPENSE,0.0,17426.37,CR entry — Technology & Operations,Technology
+800430,JB-000216,2026-03-06,2026-03,1000,Cash on Hand,ASSET,396752.29,0.0,DR entry — Cash on Hand,Member Experience
+800431,JB-000216,2026-03-06,2026-03,2100,Member Deposits,LIABILITY,0.0,396752.29,CR entry — Member Deposits,Member Experience
+800432,JB-000217,2025-10-06,2025-10,2200,Term Deposits,LIABILITY,15692.44,0.0,DR entry — Term Deposits,Community Impact
+800433,JB-000217,2025-10-06,2025-10,5100,Salaries & Benefits,EXPENSE,0.0,15692.44,CR entry — Salaries & Benefits,Community Impact
+800434,JB-000218,2025-10-08,2025-10,1000,Cash on Hand,ASSET,251222.79,0.0,DR entry — Cash on Hand,Insurance Solutions
+800435,JB-000218,2025-10-08,2025-10,2100,Member Deposits,LIABILITY,0.0,251222.79,CR entry — Member Deposits,Insurance Solutions
+800436,JB-000219,2025-09-04,2025-09,1000,Cash on Hand,ASSET,198265.3,0.0,DR entry — Cash on Hand,Risk & Compliance
+800437,JB-000219,2025-09-04,2025-09,2100,Member Deposits,LIABILITY,0.0,198265.3,CR entry — Member Deposits,Risk & Compliance
+800438,JB-000220,2026-04-17,2026-04,1300,Member Mortgages Receivable,ASSET,38719.0,0.0,DR entry — Member Mortgages Receivable,Technology
+800439,JB-000220,2026-04-17,2026-04,4000,Interest Income,REVENUE,0.0,38719.0,CR entry — Interest Income,Technology
+800440,JB-000221,2026-04-02,2026-04,4200,Insurance Commission Revenue,REVENUE,92696.35,0.0,DR entry — Insurance Commission Revenue,Technology
+800441,JB-000221,2026-04-02,2026-04,1300,Member Mortgages Receivable,ASSET,0.0,92696.35,CR entry — Member Mortgages Receivable,Technology
+800442,JB-000222,2026-01-12,2026-01,4000,Interest Income,REVENUE,34195.31,0.0,DR entry — Interest Income,Risk & Compliance
+800443,JB-000222,2026-01-12,2026-01,4200,Insurance Commission Revenue,REVENUE,0.0,34195.31,CR entry — Insurance Commission Revenue,Risk & Compliance
+800444,JB-000223,2025-11-21,2025-11,1000,Cash on Hand,ASSET,565715.68,0.0,DR entry — Cash on Hand,Retail Banking
+800445,JB-000223,2025-11-21,2025-11,2100,Member Deposits,LIABILITY,0.0,565715.68,CR entry — Member Deposits,Retail Banking
+800446,JB-000224,2026-01-19,2026-01,1000,Cash on Hand,ASSET,43231.04,0.0,DR entry — Cash on Hand,Member Experience
+800447,JB-000224,2026-01-19,2026-01,2100,Member Deposits,LIABILITY,0.0,43231.04,CR entry — Member Deposits,Member Experience
+800448,JB-000225,2026-02-28,2026-02,1100,Investment Securities,ASSET,73174.13,0.0,DR entry — Investment Securities,Technology
+800449,JB-000225,2026-02-28,2026-02,1300,Member Mortgages Receivable,ASSET,0.0,73174.13,CR entry — Member Mortgages Receivable,Technology
+800450,JB-000226,2025-10-26,2025-10,1000,Cash on Hand,ASSET,692845.04,0.0,DR entry — Cash on Hand,Member Experience
+800451,JB-000226,2025-10-26,2025-10,2100,Member Deposits,LIABILITY,0.0,692845.04,CR entry — Member Deposits,Member Experience
+800452,JB-000227,2025-09-14,2025-09,1000,Cash on Hand,ASSET,84807.96,0.0,DR entry — Cash on Hand,Retail Banking
+800453,JB-000227,2025-09-14,2025-09,2100,Member Deposits,LIABILITY,0.0,84807.96,CR entry — Member Deposits,Retail Banking
+800454,JB-000228,2026-04-07,2026-04,5400,Community Impact Contributions,EXPENSE,10021.29,0.0,DR entry — Community Impact Contributions,Finance & Treasury
+800455,JB-000228,2026-04-07,2026-04,5100,Salaries & Benefits,EXPENSE,0.0,10021.29,CR entry — Salaries & Benefits,Finance & Treasury
+800456,JB-000229,2026-04-15,2026-04,1100,Investment Securities,ASSET,12277.48,0.0,DR entry — Investment Securities,Technology
+800457,JB-000229,2026-04-15,2026-04,3100,Retained Earnings,EQUITY,0.0,12277.48,CR entry — Retained Earnings,Technology
+800458,JB-000230,2026-05-16,2026-05,1000,Cash on Hand,ASSET,319440.73,0.0,DR entry — Cash on Hand,Commercial Banking
+800459,JB-000230,2026-05-16,2026-05,2100,Member Deposits,LIABILITY,0.0,319440.73,CR entry — Member Deposits,Commercial Banking
+800460,JB-000231,2025-07-01,2025-07,4200,Insurance Commission Revenue,REVENUE,13223.88,0.0,DR entry — Insurance Commission Revenue,Community Impact
+800461,JB-000231,2025-07-01,2025-07,1100,Investment Securities,ASSET,0.0,13223.88,CR entry — Investment Securities,Community Impact
+800462,JB-000232,2025-10-19,2025-10,5000,Interest Expense,EXPENSE,53001.66,0.0,DR entry — Interest Expense,People & Culture
+800463,JB-000232,2025-10-19,2025-10,4100,Fee Income,REVENUE,0.0,53001.66,CR entry — Fee Income,People & Culture
+800464,JB-000233,2025-06-21,2025-06,1000,Cash on Hand,ASSET,141469.26,0.0,DR entry — Cash on Hand,Wealth Management
+800465,JB-000233,2025-06-21,2025-06,2100,Member Deposits,LIABILITY,0.0,141469.26,CR entry — Member Deposits,Wealth Management
+800466,JB-000234,2026-02-24,2026-02,1000,Cash on Hand,ASSET,121333.52,0.0,DR entry — Cash on Hand,Retail Banking
+800467,JB-000234,2026-02-24,2026-02,2100,Member Deposits,LIABILITY,0.0,121333.52,CR entry — Member Deposits,Retail Banking
+800468,JB-000235,2026-03-15,2026-03,1000,Cash on Hand,ASSET,271846.04,0.0,DR entry — Cash on Hand,Wealth Management
+800469,JB-000235,2026-03-15,2026-03,2100,Member Deposits,LIABILITY,0.0,271846.04,CR entry — Member Deposits,Wealth Management
+800470,JB-000236,2025-10-20,2025-10,1300,Member Mortgages Receivable,ASSET,40968.98,0.0,DR entry — Member Mortgages Receivable,Member Experience
+800471,JB-000236,2025-10-20,2025-10,1400,Premises & Equipment,ASSET,0.0,40968.98,CR entry — Premises & Equipment,Member Experience
+800472,JB-000237,2026-01-17,2026-01,5300,Technology & Operations,EXPENSE,19726.48,0.0,DR entry — Technology & Operations,Wealth Management
+800473,JB-000237,2026-01-17,2026-01,1400,Premises & Equipment,ASSET,0.0,19726.48,CR entry — Premises & Equipment,Wealth Management
+800474,JB-000238,2026-05-14,2026-05,3100,Retained Earnings,EQUITY,84250.36,0.0,DR entry — Retained Earnings,Insurance Solutions
+800475,JB-000238,2026-05-14,2026-05,1000,Cash on Hand,ASSET,0.0,84250.36,CR entry — Cash on Hand,Insurance Solutions
+800476,JB-000239,2025-07-04,2025-07,4100,Fee Income,REVENUE,91888.42,0.0,DR entry — Fee Income,Retail Banking
+800477,JB-000239,2025-07-04,2025-07,4200,Insurance Commission Revenue,REVENUE,0.0,91888.42,CR entry — Insurance Commission Revenue,Retail Banking
+800478,JB-000240,2026-05-04,2026-05,1000,Cash on Hand,ASSET,43277.59,0.0,DR entry — Cash on Hand,Community Impact
+800479,JB-000240,2026-05-04,2026-05,2100,Member Deposits,LIABILITY,0.0,43277.59,CR entry — Member Deposits,Community Impact
+800480,JB-000241,2025-11-16,2025-11,1000,Cash on Hand,ASSET,165125.65,0.0,DR entry — Cash on Hand,Community Impact
+800481,JB-000241,2025-11-16,2025-11,2100,Member Deposits,LIABILITY,0.0,165125.65,CR entry — Member Deposits,Community Impact
+800482,JB-000242,2026-02-28,2026-02,1000,Cash on Hand,ASSET,63530.93,0.0,DR entry — Cash on Hand,Community Impact
+800483,JB-000242,2026-02-28,2026-02,2100,Member Deposits,LIABILITY,0.0,63530.93,CR entry — Member Deposits,Community Impact
+800484,JB-000243,2025-08-04,2025-08,1000,Cash on Hand,ASSET,67095.44,0.0,DR entry — Cash on Hand,Insurance Solutions
+800485,JB-000243,2025-08-04,2025-08,2100,Member Deposits,LIABILITY,0.0,67095.44,CR entry — Member Deposits,Insurance Solutions
+800486,JB-000244,2026-05-10,2026-05,1300,Member Mortgages Receivable,ASSET,24068.09,0.0,DR entry — Member Mortgages Receivable,People & Culture
+800487,JB-000244,2026-05-10,2026-05,4200,Insurance Commission Revenue,REVENUE,0.0,24068.09,CR entry — Insurance Commission Revenue,People & Culture
+800488,JB-000245,2025-08-30,2025-08,1000,Cash on Hand,ASSET,246818.92,0.0,DR entry — Cash on Hand,Risk & Compliance
+800489,JB-000245,2025-08-30,2025-08,2100,Member Deposits,LIABILITY,0.0,246818.92,CR entry — Member Deposits,Risk & Compliance
+800490,JB-000246,2026-04-18,2026-04,1400,Premises & Equipment,ASSET,75890.58,0.0,DR entry — Premises & Equipment,Community Impact
+800491,JB-000246,2026-04-18,2026-04,3100,Retained Earnings,EQUITY,0.0,75890.58,CR entry — Retained Earnings,Community Impact
+800492,JB-000247,2026-03-06,2026-03,1000,Cash on Hand,ASSET,281668.2,0.0,DR entry — Cash on Hand,Member Experience
+800493,JB-000247,2026-03-06,2026-03,2100,Member Deposits,LIABILITY,0.0,281668.2,CR entry — Member Deposits,Member Experience
+800494,JB-000248,2025-06-12,2025-06,3100,Retained Earnings,EQUITY,25666.27,0.0,DR entry — Retained Earnings,Technology
+800495,JB-000248,2025-06-12,2025-06,1400,Premises & Equipment,ASSET,0.0,25666.27,CR entry — Premises & Equipment,Technology
+800496,JB-000249,2026-05-26,2026-05,1300,Member Mortgages Receivable,ASSET,29331.91,0.0,DR entry — Member Mortgages Receivable,Member Experience
+800497,JB-000249,2026-05-26,2026-05,2200,Term Deposits,LIABILITY,0.0,29331.91,CR entry — Term Deposits,Member Experience
+800498,JB-000250,2025-12-24,2025-12,1200,Member Loans Receivable,ASSET,30210.79,0.0,DR entry — Member Loans Receivable,Member Experience
+800499,JB-000250,2025-12-24,2025-12,5200,Occupancy & Branch Operations,EXPENSE,0.0,30210.79,CR entry — Occupancy & Branch Operations,Member Experience

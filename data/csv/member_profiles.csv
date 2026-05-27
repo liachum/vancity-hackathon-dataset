@@ -1,0 +1,501 @@
+member_id,first_name,last_name,date_of_birth,age_band,segment,home_branch_id,home_postal_code,city,province,member_since,active_flag,churn_date,email_opt_in,risk_tier
+100000,Wayne,Hunt,1949-04-05,65+,BC Tech Professional,B04,V6M,Vancouver,BC,2026-02-12,True,,False,MEDIUM
+100001,Curtis,Walker,1998-02-27,25-34,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-12-27,True,,True,MEDIUM
+100002,Angela,Logan,1981-01-24,35-49,Gen Z Digital Native,B17,V0N,Alert Bay,BC,2026-03-22,True,,True,LOW
+100003,Jessica,Tate,1977-07-21,35-49,Gen Z Digital Native,B11,V3T,Surrey,BC,2026-01-11,False,2026-05-11,True,LOW
+100004,Brenda,Allen,1990-12-19,35-49,BC Tech Professional,B14,V8W,Victoria,BC,2025-11-24,True,,False,LOW
+100005,Daniel,Montoya,1981-12-08,35-49,Vancouver Island Retiree,B03,V5L,Vancouver,BC,2025-07-10,True,,True,LOW
+100006,Lisa,Jennings,1971-01-28,50-64,BC Tech Professional,B07,V5T,Vancouver,BC,2026-05-24,True,,True,LOW
+100007,Jason,King,1986-03-28,35-49,Affordable Housing Co-op,B07,V5T,Vancouver,BC,2025-07-24,True,,False,MEDIUM
+100008,Sarah,Trujillo,2006-01-26,<25,New Immigrant,B17,V0N,Alert Bay,BC,2026-02-18,True,,True,HIGH
+100009,William,Jones,2007-05-17,<25,Affordable Housing Co-op,B17,V0N,Alert Bay,BC,2025-06-07,True,,False,MEDIUM
+100010,Angela,Carter,1963-11-12,50-64,Squamish/Whistler Outdoor,B07,V5T,Vancouver,BC,2025-07-17,True,,True,LOW
+100011,Nancy,Padilla,1971-08-04,50-64,Gen Z Digital Native,B09,V5H,Burnaby,BC,2025-07-27,True,,True,LOW
+100012,Angel,Page,1979-07-05,35-49,BC Tech Professional,B07,V5T,Vancouver,BC,2025-12-17,True,,True,MEDIUM
+100013,Robert,Ross,1965-05-23,50-64,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-12-17,True,,True,LOW
+100014,Vernon,Wilson,1980-01-21,35-49,Mission-Aligned Activists,B02,V6K,Vancouver,BC,2026-03-27,True,,False,HIGH
+100015,Karen,Greene,1974-10-26,50-64,Squamish/Whistler Outdoor,B13,V7T,West Vancouver,BC,2025-10-06,True,,True,MEDIUM
+100016,Sabrina,Green,1973-10-21,50-64,Gen Z Digital Native,B17,V0N,Alert Bay,BC,2026-03-07,True,,True,LOW
+100017,Sara,Mendoza,1969-02-11,50-64,Squamish/Whistler Outdoor,B16,V8B,Squamish,BC,2025-07-15,True,,False,HIGH
+100018,Anthony,Walker,1975-08-02,50-64,New Immigrant,B10,V6Y,Richmond,BC,2025-08-27,True,,False,LOW
+100019,Brandon,Bush,1949-11-29,65+,Vancouver Island Retiree,B03,V5L,Vancouver,BC,2026-02-05,True,,True,MEDIUM
+100020,Curtis,Dean,1999-12-05,25-34,New Immigrant,B05,V6P,Vancouver,BC,2025-06-02,True,,True,LOW
+100021,Timothy,Perez,1972-06-02,50-64,Affordable Housing Co-op,B03,V5L,Vancouver,BC,2025-09-04,True,,True,MEDIUM
+100022,Courtney,Bryant,1999-11-14,25-34,Vancouver Island Retiree,B10,V6Y,Richmond,BC,2026-04-16,True,,True,MEDIUM
+100023,Sarah,Archer,1972-05-18,50-64,Gen Z Digital Native,B07,V5T,Vancouver,BC,2026-02-01,True,,False,LOW
+100024,Anita,Santiago,1977-05-30,35-49,Affordable Housing Co-op,B17,V0N,Alert Bay,BC,2026-03-28,True,,True,LOW
+100025,Lauren,Shaw,1961-09-13,50-64,Squamish/Whistler Outdoor,B06,V5K,Vancouver,BC,2026-03-22,True,,True,MEDIUM
+100026,Nicole,Hamilton,1973-01-02,50-64,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-12-04,False,2025-06-21,True,LOW
+100027,Joseph,Johnson,1960-10-29,65+,Vancouver Island Retiree,B13,V7T,West Vancouver,BC,2025-06-08,False,2026-01-24,True,LOW
+100028,Carla,Ellis,1984-09-01,35-49,Squamish/Whistler Outdoor,B12,V7M,North Vancouver,BC,2026-02-04,True,,True,MEDIUM
+100029,Tracy,Dorsey,1975-11-28,50-64,Affordable Housing Co-op,B05,V6P,Vancouver,BC,2025-09-08,True,,True,LOW
+100030,Todd,Dixon,1958-07-26,65+,Affordable Housing Co-op,B03,V5L,Vancouver,BC,2025-06-12,True,,False,LOW
+100031,Lindsey,Grant,1995-12-04,25-34,Squamish/Whistler Outdoor,B07,V5T,Vancouver,BC,2025-06-19,True,,False,LOW
+100032,Marie,Stewart,2001-04-11,25-34,Mission-Aligned Activists,B01,V6B,Vancouver,BC,2026-02-21,True,,False,MEDIUM
+100033,Corey,Norris,2001-11-27,<25,Mission-Aligned Activists,B05,V6P,Vancouver,BC,2025-08-29,True,,True,LOW
+100034,Zachary,Chavez,1993-03-19,25-34,New Immigrant,B03,V5L,Vancouver,BC,2025-08-29,True,,True,LOW
+100035,Tammy,Kirby,2005-02-07,<25,BC Tech Professional,B15,V9R,Nanaimo,BC,2025-08-24,True,,True,LOW
+100036,Caleb,Adams,1973-01-08,50-64,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-07-13,True,,True,HIGH
+100037,Colin,Adkins,1974-04-17,50-64,Vancouver Island Retiree,B16,V8B,Squamish,BC,2025-12-20,True,,False,MEDIUM
+100038,Shannon,Smith,1968-07-18,50-64,Indigenous Banking,B06,V5K,Vancouver,BC,2025-11-22,True,,True,MEDIUM
+100039,Beverly,Randolph,1941-05-31,65+,BC Tech Professional,B07,V5T,Vancouver,BC,2026-04-08,True,,True,LOW
+100040,Laura,Wright,1946-11-18,65+,Affordable Housing Co-op,B08,V5B,Burnaby,BC,2026-03-10,True,,True,LOW
+100041,Karen,Huber,1982-05-22,35-49,Mission-Aligned Activists,B10,V6Y,Richmond,BC,2026-01-04,True,,False,MEDIUM
+100042,Cynthia,Moore,1985-07-08,35-49,Vancouver Island Retiree,B06,V5K,Vancouver,BC,2025-07-19,True,,True,MEDIUM
+100043,Brandy,Hammond,1962-02-01,50-64,Squamish/Whistler Outdoor,B11,V3T,Surrey,BC,2025-08-16,True,,True,LOW
+100044,Travis,Le,2004-02-04,<25,New Immigrant,B10,V6Y,Richmond,BC,2025-06-02,True,,True,LOW
+100045,Jeffrey,Matthews,1950-04-20,65+,Vancouver Island Retiree,B04,V6M,Vancouver,BC,2026-03-17,True,,False,LOW
+100046,Nancy,Wagner,2004-08-23,<25,Affordable Housing Co-op,B16,V8B,Squamish,BC,2026-04-26,True,,True,LOW
+100047,Elizabeth,Mcconnell,1946-12-21,65+,BC Tech Professional,B07,V5T,Vancouver,BC,2026-01-17,True,,False,LOW
+100048,Robyn,Torres,1993-02-07,25-34,Gen Z Digital Native,B13,V7T,West Vancouver,BC,2026-05-09,True,,True,LOW
+100049,Lindsey,Meyer,1968-08-04,50-64,Mission-Aligned Activists,B13,V7T,West Vancouver,BC,2026-01-04,True,,True,LOW
+100050,Alexis,Rodriguez,1954-05-19,65+,BC Tech Professional,B04,V6M,Vancouver,BC,2025-12-25,True,,False,LOW
+100051,Brett,Reed,1999-12-28,25-34,BC Tech Professional,B12,V7M,North Vancouver,BC,2025-06-23,True,,True,MEDIUM
+100052,Kayla,Johnson,1964-09-21,50-64,Mission-Aligned Activists,B04,V6M,Vancouver,BC,2026-02-17,True,,True,MEDIUM
+100053,Mark,Torres,1975-01-31,50-64,New Immigrant,B01,V6B,Vancouver,BC,2025-07-29,True,,True,LOW
+100054,David,Rush,1962-12-01,50-64,Vancouver Island Retiree,B15,V9R,Nanaimo,BC,2025-07-29,True,,True,MEDIUM
+100055,Linda,Moore,1979-02-15,35-49,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-12-15,True,,False,LOW
+100056,Ryan,Rogers,1975-09-10,50-64,BC Tech Professional,B01,V6B,Vancouver,BC,2026-01-26,True,,False,LOW
+100057,Erika,Jones,1980-11-17,35-49,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-08-25,True,,False,HIGH
+100058,James,Dorsey,1967-09-29,50-64,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-11-16,True,,False,LOW
+100059,Amy,Combs,1944-05-20,65+,Vancouver Island Retiree,B01,V6B,Vancouver,BC,2025-09-27,True,,False,MEDIUM
+100060,Karen,Lopez,1971-03-21,50-64,Squamish/Whistler Outdoor,B05,V6P,Vancouver,BC,2025-12-16,True,,True,MEDIUM
+100061,Natalie,Anderson,1988-04-27,35-49,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-11-17,True,,True,LOW
+100062,Kristen,Black,1976-05-16,50-64,Affordable Housing Co-op,B16,V8B,Squamish,BC,2026-01-23,True,,False,LOW
+100063,Ethan,Richard,2004-07-13,<25,Vancouver Island Retiree,B06,V5K,Vancouver,BC,2025-08-12,True,,True,LOW
+100064,Ronald,Gutierrez,1967-02-19,50-64,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-06-14,True,,True,LOW
+100065,Kevin,Cooper,1946-08-04,65+,Mission-Aligned Activists,B10,V6Y,Richmond,BC,2025-07-16,True,,True,LOW
+100066,Tyler,Deleon,1958-10-14,65+,BC Tech Professional,B07,V5T,Vancouver,BC,2025-06-17,True,,True,HIGH
+100067,Taylor,Nguyen,1968-11-02,50-64,Gen Z Digital Native,B07,V5T,Vancouver,BC,2026-04-29,False,2025-07-17,True,LOW
+100068,David,Hogan,1973-03-19,50-64,BC Tech Professional,B14,V8W,Victoria,BC,2025-10-06,True,,False,MEDIUM
+100069,Lisa,Abbott,1993-12-24,25-34,Mission-Aligned Activists,B08,V5B,Burnaby,BC,2025-10-22,True,,True,LOW
+100070,Stephanie,Johns,1956-08-31,65+,BC Tech Professional,B14,V8W,Victoria,BC,2026-04-13,False,2026-04-01,True,HIGH
+100071,Ricky,Logan,1984-01-05,35-49,Gen Z Digital Native,B13,V7T,West Vancouver,BC,2026-02-25,True,,True,LOW
+100072,Ellen,Ali,1997-06-18,25-34,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-06-09,True,,True,MEDIUM
+100073,Eric,Hoffman,1964-08-17,50-64,Gen Z Digital Native,B01,V6B,Vancouver,BC,2025-06-27,True,,True,LOW
+100074,Amanda,Rodriguez,1979-03-04,35-49,BC Tech Professional,B07,V5T,Vancouver,BC,2025-07-19,True,,True,MEDIUM
+100075,Angela,Bradley,1988-08-27,35-49,New Immigrant,B03,V5L,Vancouver,BC,2026-04-06,True,,True,LOW
+100076,Kenneth,Adams,1955-07-21,65+,Mission-Aligned Activists,B17,V0N,Alert Bay,BC,2026-02-15,True,,True,MEDIUM
+100077,Craig,Baker,1978-01-28,35-49,New Immigrant,B07,V5T,Vancouver,BC,2025-06-30,True,,True,LOW
+100078,George,Cohen,2004-06-02,<25,BC Tech Professional,B11,V3T,Surrey,BC,2026-04-29,True,,True,LOW
+100079,Jennifer,Lopez,1991-07-02,25-34,BC Tech Professional,B12,V7M,North Vancouver,BC,2026-04-27,True,,True,LOW
+100080,William,Hill,1982-12-25,35-49,BC Tech Professional,B16,V8B,Squamish,BC,2026-05-13,True,,False,LOW
+100081,Kelly,Edwards,1996-08-31,25-34,New Immigrant,B07,V5T,Vancouver,BC,2025-08-13,True,,True,MEDIUM
+100082,Bryan,Jenkins,1958-08-13,65+,BC Tech Professional,B15,V9R,Nanaimo,BC,2025-07-25,True,,False,LOW
+100083,Kimberly,Perry,2000-09-01,25-34,Affordable Housing Co-op,B05,V6P,Vancouver,BC,2025-10-10,True,,False,LOW
+100084,Colin,Johnson,1942-06-02,65+,BC Tech Professional,B04,V6M,Vancouver,BC,2026-03-16,True,,True,LOW
+100085,Gina,Ray,1949-07-08,65+,Vancouver Island Retiree,B12,V7M,North Vancouver,BC,2025-11-14,True,,False,LOW
+100086,Michael,Chan,2003-03-07,<25,Affordable Housing Co-op,B07,V5T,Vancouver,BC,2025-12-29,True,,True,HIGH
+100087,Diana,Gilbert,1981-06-23,35-49,Mission-Aligned Activists,B06,V5K,Vancouver,BC,2026-03-08,True,,True,LOW
+100088,Leslie,Lewis,2002-06-06,<25,New Immigrant,B07,V5T,Vancouver,BC,2026-01-24,True,,True,LOW
+100089,Tiffany,Johns,1971-12-08,50-64,Vancouver Island Retiree,B09,V5H,Burnaby,BC,2026-04-29,True,,True,LOW
+100090,Michelle,Maldonado,1986-09-14,35-49,Gen Z Digital Native,B08,V5B,Burnaby,BC,2026-02-13,True,,True,LOW
+100091,Paul,Valentine,2002-05-13,<25,Affordable Housing Co-op,B08,V5B,Burnaby,BC,2025-05-31,True,,True,HIGH
+100092,Jill,Kim,1964-11-30,50-64,BC Tech Professional,B16,V8B,Squamish,BC,2026-05-05,True,,True,LOW
+100093,Heather,Roberts,1942-12-17,65+,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2026-03-08,False,2025-06-16,True,LOW
+100094,Lauren,Martinez,2004-08-23,<25,Affordable Housing Co-op,B06,V5K,Vancouver,BC,2026-02-12,True,,False,HIGH
+100095,Luis,Leach,1992-01-29,25-34,New Immigrant,B12,V7M,North Vancouver,BC,2025-11-04,True,,True,MEDIUM
+100096,Matthew,Hoffman,1977-03-07,35-49,Mission-Aligned Activists,B10,V6Y,Richmond,BC,2026-01-31,True,,True,LOW
+100097,Daniel,Montgomery,1989-01-10,35-49,BC Tech Professional,B16,V8B,Squamish,BC,2025-10-13,True,,False,LOW
+100098,David,Gomez,1949-03-16,65+,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-12-22,True,,False,MEDIUM
+100099,Diana,Johnson,1984-02-28,35-49,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-10-25,True,,True,MEDIUM
+100100,Michael,Cruz,1979-07-22,35-49,Affordable Housing Co-op,B07,V5T,Vancouver,BC,2026-01-31,True,,True,LOW
+100101,Robert,Robinson,1957-03-12,65+,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-08-23,True,,False,HIGH
+100102,Amy,Stanley,1949-08-30,65+,Affordable Housing Co-op,B07,V5T,Vancouver,BC,2025-12-08,True,,False,HIGH
+100103,Gabriela,Sanders,2003-02-01,<25,New Immigrant,B01,V6B,Vancouver,BC,2025-09-10,True,,False,LOW
+100104,Dylan,Johnson,1958-03-24,65+,Gen Z Digital Native,B08,V5B,Burnaby,BC,2025-10-11,True,,False,LOW
+100105,Timothy,Baker,1959-09-02,65+,New Immigrant,B12,V7M,North Vancouver,BC,2026-04-24,True,,True,LOW
+100106,Sheryl,Wheeler,1962-03-04,50-64,Affordable Housing Co-op,B05,V6P,Vancouver,BC,2026-05-21,True,,False,LOW
+100107,Angela,Santos,1996-10-22,25-34,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2026-05-02,True,,True,LOW
+100108,Willie,Baker,2004-11-04,<25,Mission-Aligned Activists,B06,V5K,Vancouver,BC,2026-02-26,True,,True,LOW
+100109,Karen,Stewart,1983-03-06,35-49,Gen Z Digital Native,B02,V6K,Vancouver,BC,2026-05-09,True,,True,LOW
+100110,Alexander,Spence,1984-10-25,35-49,Indigenous Banking,B07,V5T,Vancouver,BC,2025-10-26,False,2025-07-08,False,LOW
+100111,Tara,Shelton,1972-06-14,50-64,Mission-Aligned Activists,B15,V9R,Nanaimo,BC,2025-11-08,True,,True,LOW
+100112,Sara,Escobar,1998-04-18,25-34,Mission-Aligned Activists,B02,V6K,Vancouver,BC,2026-03-22,True,,False,MEDIUM
+100113,Theresa,Tapia,1967-09-27,50-64,Gen Z Digital Native,B12,V7M,North Vancouver,BC,2025-08-17,True,,False,LOW
+100114,Maria,Cooper,1956-09-29,65+,BC Tech Professional,B15,V9R,Nanaimo,BC,2025-08-21,True,,False,LOW
+100115,Michael,Walsh,1954-08-31,65+,Mission-Aligned Activists,B13,V7T,West Vancouver,BC,2025-12-28,True,,True,LOW
+100116,Thomas,Kramer,1977-08-14,35-49,Indigenous Banking,B08,V5B,Burnaby,BC,2026-04-13,True,,False,LOW
+100117,Jacob,Burton,1979-09-19,35-49,Mission-Aligned Activists,B17,V0N,Alert Bay,BC,2025-09-11,True,,True,LOW
+100118,Patricia,Clements,1951-07-20,65+,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-07-23,False,2025-07-26,True,MEDIUM
+100119,Mary,Park,1995-02-08,25-34,Mission-Aligned Activists,B15,V9R,Nanaimo,BC,2025-08-08,True,,False,MEDIUM
+100120,Danielle,Miller,1993-11-22,25-34,Vancouver Island Retiree,B11,V3T,Surrey,BC,2025-12-15,False,2026-02-16,True,LOW
+100121,Jessica,Taylor,1966-01-01,50-64,Affordable Housing Co-op,B13,V7T,West Vancouver,BC,2025-08-04,True,,True,LOW
+100122,Yolanda,Smith,1990-03-16,35-49,New Immigrant,B13,V7T,West Vancouver,BC,2026-04-02,True,,True,MEDIUM
+100123,Melinda,Aguilar,1955-09-24,65+,BC Tech Professional,B07,V5T,Vancouver,BC,2025-10-03,True,,True,LOW
+100124,Stephanie,James,1979-03-11,35-49,Gen Z Digital Native,B07,V5T,Vancouver,BC,2026-02-19,True,,False,MEDIUM
+100125,Zachary,Schneider,2004-12-18,<25,Mission-Aligned Activists,B11,V3T,Surrey,BC,2026-03-24,True,,True,LOW
+100126,William,Miller,1951-10-31,65+,New Immigrant,B04,V6M,Vancouver,BC,2026-04-21,True,,False,MEDIUM
+100127,Matthew,Green,1989-09-30,35-49,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-11-05,False,2025-06-21,True,LOW
+100128,Brittany,Cobb,1944-02-22,65+,Mission-Aligned Activists,B10,V6Y,Richmond,BC,2025-06-18,True,,True,MEDIUM
+100129,Kelly,Weaver,1952-02-08,65+,Vancouver Island Retiree,B04,V6M,Vancouver,BC,2025-11-13,True,,True,LOW
+100130,Teresa,Lopez,1964-12-22,50-64,Vancouver Island Retiree,B12,V7M,North Vancouver,BC,2026-01-20,True,,True,LOW
+100131,Albert,Obrien,1990-09-13,35-49,New Immigrant,B12,V7M,North Vancouver,BC,2026-01-31,True,,True,LOW
+100132,Roberto,Burnett,1973-01-29,50-64,Affordable Housing Co-op,B04,V6M,Vancouver,BC,2026-03-24,True,,True,LOW
+100133,Tiffany,Shea,2000-12-08,25-34,New Immigrant,B08,V5B,Burnaby,BC,2025-06-12,True,,False,LOW
+100134,Zachary,White,1952-09-04,65+,BC Tech Professional,B07,V5T,Vancouver,BC,2026-01-02,True,,True,LOW
+100135,Frank,Eaton,1976-12-23,35-49,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2026-02-21,False,2025-07-08,False,LOW
+100136,Nicole,Schneider,1975-05-22,50-64,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-12-19,True,,False,MEDIUM
+100137,Nicholas,Richardson,1941-07-13,65+,New Immigrant,B15,V9R,Nanaimo,BC,2025-05-28,True,,True,MEDIUM
+100138,Eric,Bishop,1955-09-01,65+,Affordable Housing Co-op,B06,V5K,Vancouver,BC,2025-12-03,True,,True,HIGH
+100139,Traci,Washington,1949-10-01,65+,Vancouver Island Retiree,B08,V5B,Burnaby,BC,2026-04-14,True,,True,MEDIUM
+100140,Jessica,James,1999-01-30,25-34,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-11-24,True,,False,MEDIUM
+100141,Deborah,Bailey,1982-02-12,35-49,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-06-12,True,,False,HIGH
+100142,David,Stone,2001-06-04,<25,Mission-Aligned Activists,B17,V0N,Alert Bay,BC,2025-07-11,True,,True,LOW
+100143,Frances,Bryant,1996-02-02,25-34,Affordable Housing Co-op,B11,V3T,Surrey,BC,2025-06-17,True,,True,MEDIUM
+100144,Christopher,Maxwell,1980-01-11,35-49,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2026-04-16,True,,True,LOW
+100145,Troy,Collins,1947-03-14,65+,Affordable Housing Co-op,B02,V6K,Vancouver,BC,2025-09-19,True,,True,LOW
+100146,Jeremy,Nguyen,1991-02-11,35-49,New Immigrant,B01,V6B,Vancouver,BC,2026-03-06,True,,False,LOW
+100147,Martin,Meadows,1974-10-24,50-64,Mission-Aligned Activists,B09,V5H,Burnaby,BC,2025-09-05,True,,True,LOW
+100148,Meredith,Powell,1989-03-04,35-49,New Immigrant,B06,V5K,Vancouver,BC,2025-06-04,True,,False,LOW
+100149,Lindsay,Robinson,1953-01-23,65+,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-09-27,True,,True,MEDIUM
+100150,Michael,Cobb,1986-11-18,35-49,Mission-Aligned Activists,B12,V7M,North Vancouver,BC,2026-03-03,True,,True,LOW
+100151,Linda,James,1968-06-09,50-64,Vancouver Island Retiree,B17,V0N,Alert Bay,BC,2026-05-04,True,,True,LOW
+100152,Julia,Douglas,1951-08-03,65+,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-10-02,False,2025-07-09,False,HIGH
+100153,Joseph,Houston,1949-10-26,65+,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2026-05-09,True,,True,MEDIUM
+100154,Maureen,Wallace,1962-07-10,50-64,Indigenous Banking,B01,V6B,Vancouver,BC,2025-11-17,True,,True,LOW
+100155,Courtney,Young,1950-12-29,65+,BC Tech Professional,B04,V6M,Vancouver,BC,2026-01-22,True,,True,HIGH
+100156,Anna,Martinez,2005-07-26,<25,Mission-Aligned Activists,B17,V0N,Alert Bay,BC,2025-07-30,False,2026-02-20,True,LOW
+100157,Stephen,Morales,1960-10-07,65+,Mission-Aligned Activists,B10,V6Y,Richmond,BC,2026-04-02,True,,True,MEDIUM
+100158,Jennifer,Craig,1942-10-31,65+,New Immigrant,B01,V6B,Vancouver,BC,2025-07-27,True,,False,LOW
+100159,Erin,Livingston,1963-08-19,50-64,Gen Z Digital Native,B03,V5L,Vancouver,BC,2025-10-13,True,,True,HIGH
+100160,Melanie,Cisneros,2001-05-12,25-34,BC Tech Professional,B11,V3T,Surrey,BC,2026-04-09,True,,True,LOW
+100161,Amy,Clark,1985-06-17,35-49,Mission-Aligned Activists,B06,V5K,Vancouver,BC,2026-03-02,False,2025-09-12,False,LOW
+100162,Mark,Livingston,1964-08-22,50-64,BC Tech Professional,B14,V8W,Victoria,BC,2026-05-15,True,,True,LOW
+100163,Alex,Hansen,1989-03-18,35-49,Mission-Aligned Activists,B14,V8W,Victoria,BC,2025-11-13,True,,True,MEDIUM
+100164,Matthew,Newman,1958-01-16,65+,Squamish/Whistler Outdoor,B11,V3T,Surrey,BC,2026-02-25,True,,False,LOW
+100165,Kimberly,Alvarez,1968-10-06,50-64,BC Tech Professional,B16,V8B,Squamish,BC,2026-02-10,True,,False,MEDIUM
+100166,Matthew,Johnson,2000-01-31,25-34,Mission-Aligned Activists,B11,V3T,Surrey,BC,2026-01-01,True,,True,HIGH
+100167,David,Christian,1955-11-29,65+,Vancouver Island Retiree,B17,V0N,Alert Bay,BC,2026-04-04,True,,True,LOW
+100168,Andrew,Clark,1959-02-17,65+,Affordable Housing Co-op,B12,V7M,North Vancouver,BC,2025-12-23,True,,False,MEDIUM
+100169,Joshua,Mccoy,1971-07-27,50-64,BC Tech Professional,B07,V5T,Vancouver,BC,2026-05-01,True,,True,LOW
+100170,Heather,Ryan,1946-08-12,65+,Gen Z Digital Native,B13,V7T,West Vancouver,BC,2026-02-19,True,,True,LOW
+100171,Cody,Rivera,1942-02-24,65+,Squamish/Whistler Outdoor,B07,V5T,Vancouver,BC,2025-11-28,True,,False,LOW
+100172,Steven,Obrien,1955-11-18,65+,New Immigrant,B14,V8W,Victoria,BC,2025-06-09,True,,True,LOW
+100173,Kyle,Bradley,1952-09-02,65+,New Immigrant,B14,V8W,Victoria,BC,2025-08-14,True,,True,LOW
+100174,Erin,Hansen,1988-05-18,35-49,Indigenous Banking,B03,V5L,Vancouver,BC,2025-07-24,True,,True,MEDIUM
+100175,Joseph,Barnes,1948-07-13,65+,Indigenous Banking,B07,V5T,Vancouver,BC,2026-04-11,False,2025-06-30,True,MEDIUM
+100176,Jessica,Hinton,1953-08-17,65+,Squamish/Whistler Outdoor,B04,V6M,Vancouver,BC,2025-11-16,True,,True,LOW
+100177,Renee,Barrett,2006-08-19,<25,Gen Z Digital Native,B04,V6M,Vancouver,BC,2025-08-31,True,,True,LOW
+100178,Michael,Obrien,1963-12-03,50-64,BC Tech Professional,B07,V5T,Vancouver,BC,2025-07-09,True,,True,LOW
+100179,Nicole,Combs,1958-04-02,65+,Squamish/Whistler Outdoor,B04,V6M,Vancouver,BC,2026-03-03,True,,True,HIGH
+100180,Tracy,Johnson,1943-10-28,65+,Mission-Aligned Activists,B03,V5L,Vancouver,BC,2026-01-18,True,,False,LOW
+100181,Jon,Fischer,1994-10-15,25-34,New Immigrant,B02,V6K,Vancouver,BC,2025-11-21,True,,False,LOW
+100182,Joshua,Kirby,1954-07-07,65+,Vancouver Island Retiree,B15,V9R,Nanaimo,BC,2025-10-03,True,,True,LOW
+100183,Jeffery,Brown,1967-10-17,50-64,Indigenous Banking,B13,V7T,West Vancouver,BC,2025-05-31,True,,True,MEDIUM
+100184,Calvin,Bowen,1968-07-07,50-64,Gen Z Digital Native,B10,V6Y,Richmond,BC,2026-01-03,True,,False,LOW
+100185,Evelyn,Cannon,1985-01-12,35-49,New Immigrant,B03,V5L,Vancouver,BC,2026-04-15,True,,False,LOW
+100186,Timothy,Davis,1961-02-08,65+,Gen Z Digital Native,B15,V9R,Nanaimo,BC,2026-03-18,True,,False,MEDIUM
+100187,Alexandra,Nguyen,1975-01-13,50-64,Affordable Housing Co-op,B06,V5K,Vancouver,BC,2025-10-02,False,2026-04-03,True,LOW
+100188,Matthew,White,1962-05-20,50-64,Vancouver Island Retiree,B15,V9R,Nanaimo,BC,2025-10-06,True,,False,MEDIUM
+100189,Michelle,Thompson,2006-08-30,<25,Mission-Aligned Activists,B16,V8B,Squamish,BC,2026-02-14,True,,True,LOW
+100190,Stacey,Savage,1958-05-24,65+,BC Tech Professional,B07,V5T,Vancouver,BC,2025-09-04,True,,True,LOW
+100191,Patrick,Rodriguez,1975-10-03,50-64,Vancouver Island Retiree,B04,V6M,Vancouver,BC,2025-12-19,True,,True,MEDIUM
+100192,Jason,Ford,1981-08-13,35-49,Indigenous Banking,B04,V6M,Vancouver,BC,2026-01-01,True,,True,LOW
+100193,William,Rose,1955-03-28,65+,New Immigrant,B14,V8W,Victoria,BC,2025-11-24,True,,True,LOW
+100194,Latoya,Nelson,1975-04-20,50-64,Mission-Aligned Activists,B17,V0N,Alert Bay,BC,2025-12-23,True,,True,MEDIUM
+100195,Tracy,Hansen,1999-01-26,25-34,Affordable Housing Co-op,B11,V3T,Surrey,BC,2026-02-28,True,,True,LOW
+100196,Mark,Osborn,1996-11-16,25-34,New Immigrant,B10,V6Y,Richmond,BC,2026-05-24,True,,True,LOW
+100197,Christina,Ryan,1967-04-09,50-64,Mission-Aligned Activists,B09,V5H,Burnaby,BC,2026-05-23,True,,False,MEDIUM
+100198,Andrea,Petty,1951-06-07,65+,Mission-Aligned Activists,B16,V8B,Squamish,BC,2026-04-04,True,,True,LOW
+100199,David,Cabrera,1989-06-30,35-49,Mission-Aligned Activists,B05,V6P,Vancouver,BC,2025-12-26,True,,False,LOW
+100200,Bruce,Estrada,1984-10-04,35-49,Gen Z Digital Native,B04,V6M,Vancouver,BC,2025-07-01,True,,False,MEDIUM
+100201,Kristine,Everett,1943-09-05,65+,Mission-Aligned Activists,B02,V6K,Vancouver,BC,2026-03-09,True,,False,MEDIUM
+100202,Joseph,Fernandez,1953-03-18,65+,Squamish/Whistler Outdoor,B15,V9R,Nanaimo,BC,2026-03-07,True,,False,LOW
+100203,Stephen,Lopez,1964-12-08,50-64,New Immigrant,B02,V6K,Vancouver,BC,2025-08-10,True,,False,LOW
+100204,Jacob,Moore,1944-12-09,65+,New Immigrant,B07,V5T,Vancouver,BC,2025-06-19,False,2025-07-21,True,LOW
+100205,Tracy,Payne,1983-09-20,35-49,Gen Z Digital Native,B05,V6P,Vancouver,BC,2025-10-20,True,,True,LOW
+100206,Jeffrey,Diaz,1943-04-25,65+,BC Tech Professional,B08,V5B,Burnaby,BC,2026-01-17,True,,True,LOW
+100207,Steven,Burgess,1977-03-21,35-49,Mission-Aligned Activists,B11,V3T,Surrey,BC,2025-07-17,True,,True,LOW
+100208,Mark,Espinoza,1951-08-19,65+,Gen Z Digital Native,B03,V5L,Vancouver,BC,2025-05-31,True,,False,LOW
+100209,Adrian,Davis,1944-01-22,65+,BC Tech Professional,B09,V5H,Burnaby,BC,2025-10-04,True,,True,LOW
+100210,Janet,Li,1980-01-28,35-49,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-09-18,True,,True,MEDIUM
+100211,Katherine,Martin,1958-05-18,65+,Mission-Aligned Activists,B05,V6P,Vancouver,BC,2025-09-02,True,,False,LOW
+100212,Lisa,Henderson,1954-01-10,65+,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-11-27,False,2025-08-02,True,LOW
+100213,Marissa,Jackson,1969-12-26,50-64,Squamish/Whistler Outdoor,B03,V5L,Vancouver,BC,2026-03-26,True,,False,MEDIUM
+100214,Tammy,Lewis,1956-03-23,65+,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2026-03-06,True,,False,MEDIUM
+100215,Victoria,Henderson,1951-11-11,65+,Vancouver Island Retiree,B17,V0N,Alert Bay,BC,2025-06-12,True,,True,LOW
+100216,Melissa,Bush,1969-04-30,50-64,BC Tech Professional,B04,V6M,Vancouver,BC,2025-07-28,True,,False,LOW
+100217,Crystal,Alexander,2005-04-24,<25,BC Tech Professional,B17,V0N,Alert Bay,BC,2025-10-25,True,,False,HIGH
+100218,Catherine,Davis,2003-12-17,<25,Squamish/Whistler Outdoor,B02,V6K,Vancouver,BC,2025-10-22,True,,True,LOW
+100219,Jocelyn,Wilson,2000-08-05,25-34,Squamish/Whistler Outdoor,B08,V5B,Burnaby,BC,2025-05-31,False,2025-11-03,True,MEDIUM
+100220,Jennifer,Dean,1946-08-08,65+,Mission-Aligned Activists,B12,V7M,North Vancouver,BC,2026-02-05,True,,False,MEDIUM
+100221,George,Davidson,1951-10-31,65+,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-09-15,False,2025-08-07,False,MEDIUM
+100222,Stacy,Bird,1953-11-22,65+,Vancouver Island Retiree,B17,V0N,Alert Bay,BC,2025-06-26,True,,True,LOW
+100223,Tasha,Wong,1943-05-31,65+,Squamish/Whistler Outdoor,B07,V5T,Vancouver,BC,2026-03-06,True,,True,LOW
+100224,Kristine,Mitchell,2001-09-12,<25,Vancouver Island Retiree,B03,V5L,Vancouver,BC,2025-06-05,True,,False,LOW
+100225,Albert,Meyer,1965-07-03,50-64,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-08-08,True,,True,LOW
+100226,Mary,Freeman,1999-12-03,25-34,Indigenous Banking,B13,V7T,West Vancouver,BC,2025-10-08,True,,True,MEDIUM
+100227,Laura,Castro,1950-07-03,65+,Indigenous Banking,B10,V6Y,Richmond,BC,2026-01-16,True,,True,LOW
+100228,Stephen,Franklin,2005-05-24,<25,New Immigrant,B07,V5T,Vancouver,BC,2025-08-22,True,,False,MEDIUM
+100229,Sarah,Santiago,1980-07-15,35-49,Vancouver Island Retiree,B08,V5B,Burnaby,BC,2025-10-27,True,,False,LOW
+100230,Jonathan,Fleming,1962-12-06,50-64,Affordable Housing Co-op,B15,V9R,Nanaimo,BC,2025-09-05,True,,True,LOW
+100231,Michael,Mckenzie,1971-10-28,50-64,Affordable Housing Co-op,B08,V5B,Burnaby,BC,2026-03-27,True,,False,LOW
+100232,Alyssa,Garcia,1976-01-28,50-64,Indigenous Banking,B12,V7M,North Vancouver,BC,2025-09-25,True,,False,MEDIUM
+100233,Benjamin,Lawrence,1959-08-16,65+,Affordable Housing Co-op,B12,V7M,North Vancouver,BC,2025-09-02,True,,True,LOW
+100234,Sandra,Elliott,1946-01-13,65+,Vancouver Island Retiree,B09,V5H,Burnaby,BC,2025-09-18,True,,True,LOW
+100235,Debbie,Andrews,1966-11-21,50-64,Mission-Aligned Activists,B16,V8B,Squamish,BC,2025-10-13,True,,False,MEDIUM
+100236,Timothy,Johnson,1971-07-23,50-64,Vancouver Island Retiree,B03,V5L,Vancouver,BC,2025-10-14,True,,False,LOW
+100237,Dennis,Garcia,2000-09-04,25-34,Gen Z Digital Native,B03,V5L,Vancouver,BC,2026-02-18,True,,False,LOW
+100238,Amanda,Scott,1947-06-18,65+,Vancouver Island Retiree,B04,V6M,Vancouver,BC,2025-10-16,True,,True,MEDIUM
+100239,Kaitlyn,Jones,2005-07-16,<25,Squamish/Whistler Outdoor,B09,V5H,Burnaby,BC,2026-03-17,True,,False,LOW
+100240,David,Maynard,1981-02-15,35-49,Mission-Aligned Activists,B10,V6Y,Richmond,BC,2025-10-18,True,,True,LOW
+100241,Jennifer,Parker,2001-02-17,25-34,BC Tech Professional,B17,V0N,Alert Bay,BC,2026-02-15,True,,False,LOW
+100242,Marco,Mosley,1972-06-20,50-64,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-10-09,True,,True,HIGH
+100243,Ricardo,Palmer,1986-12-20,35-49,New Immigrant,B07,V5T,Vancouver,BC,2026-03-08,True,,False,LOW
+100244,Robert,Burns,1997-05-24,25-34,Squamish/Whistler Outdoor,B02,V6K,Vancouver,BC,2025-06-16,True,,True,LOW
+100245,Samuel,Mack,1980-09-17,35-49,Mission-Aligned Activists,B17,V0N,Alert Bay,BC,2025-06-04,True,,True,MEDIUM
+100246,Brittany,Webb,1980-03-25,35-49,Gen Z Digital Native,B08,V5B,Burnaby,BC,2026-03-26,True,,True,LOW
+100247,Sonia,Cruz,1942-06-24,65+,New Immigrant,B13,V7T,West Vancouver,BC,2025-09-05,False,2026-02-18,False,LOW
+100248,Steven,Taylor,1943-08-24,65+,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-07-14,True,,False,LOW
+100249,Adrienne,Adams,1957-04-22,65+,Squamish/Whistler Outdoor,B03,V5L,Vancouver,BC,2025-10-29,True,,True,LOW
+100250,Jill,Johnson,1969-11-22,50-64,Mission-Aligned Activists,B06,V5K,Vancouver,BC,2026-02-11,True,,True,MEDIUM
+100251,Abigail,Ashley,1981-02-22,35-49,Vancouver Island Retiree,B01,V6B,Vancouver,BC,2025-05-27,True,,True,LOW
+100252,Miguel,Robinson,1949-06-18,65+,Indigenous Banking,B16,V8B,Squamish,BC,2026-01-01,True,,True,LOW
+100253,George,Sullivan,1946-05-31,65+,BC Tech Professional,B07,V5T,Vancouver,BC,2025-06-17,False,2025-06-23,True,LOW
+100254,Daniel,Fritz,1948-09-23,65+,Gen Z Digital Native,B03,V5L,Vancouver,BC,2026-03-30,True,,True,LOW
+100255,Adam,Gonzalez,1967-11-10,50-64,Gen Z Digital Native,B12,V7M,North Vancouver,BC,2026-03-31,True,,True,MEDIUM
+100256,Lauren,Warren,1958-09-26,65+,Affordable Housing Co-op,B08,V5B,Burnaby,BC,2026-02-10,True,,False,LOW
+100257,Christopher,Jackson,2001-08-07,<25,Mission-Aligned Activists,B17,V0N,Alert Bay,BC,2025-07-30,True,,False,LOW
+100258,Jeffery,Wilkinson,2001-07-22,<25,Mission-Aligned Activists,B15,V9R,Nanaimo,BC,2026-03-07,True,,True,LOW
+100259,Anna,Lam,1994-05-26,25-34,Affordable Housing Co-op,B07,V5T,Vancouver,BC,2025-10-22,True,,False,MEDIUM
+100260,Austin,Choi,1977-09-05,35-49,Gen Z Digital Native,B17,V0N,Alert Bay,BC,2025-11-02,True,,False,LOW
+100261,Heather,Randall,2005-12-31,<25,Indigenous Banking,B14,V8W,Victoria,BC,2025-09-20,True,,True,LOW
+100262,Sarah,Krueger,1975-06-03,50-64,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-11-04,True,,True,LOW
+100263,Tammy,Santos,2000-12-08,25-34,Mission-Aligned Activists,B03,V5L,Vancouver,BC,2025-07-25,True,,False,MEDIUM
+100264,Brandon,Davis,2005-06-26,<25,New Immigrant,B06,V5K,Vancouver,BC,2025-09-17,True,,False,LOW
+100265,Joshua,Smith,1984-06-02,35-49,Affordable Housing Co-op,B05,V6P,Vancouver,BC,2025-08-21,True,,False,MEDIUM
+100266,Bradley,Middleton,1982-03-03,35-49,Mission-Aligned Activists,B06,V5K,Vancouver,BC,2025-08-02,True,,True,MEDIUM
+100267,Jaclyn,Payne,1946-02-08,65+,Vancouver Island Retiree,B01,V6B,Vancouver,BC,2025-08-03,True,,True,HIGH
+100268,Zachary,Fernandez,1977-07-12,35-49,Gen Z Digital Native,B01,V6B,Vancouver,BC,2026-05-10,True,,True,LOW
+100269,Brian,Bell,1974-01-31,50-64,Mission-Aligned Activists,B14,V8W,Victoria,BC,2026-04-22,True,,False,LOW
+100270,Steven,Allen,1976-10-28,35-49,New Immigrant,B07,V5T,Vancouver,BC,2025-10-25,False,2025-06-22,True,LOW
+100271,Paul,Davis,1942-05-26,65+,BC Tech Professional,B04,V6M,Vancouver,BC,2026-04-11,True,,False,LOW
+100272,Gregory,Young,1985-12-09,35-49,Squamish/Whistler Outdoor,B13,V7T,West Vancouver,BC,2026-01-04,True,,True,MEDIUM
+100273,William,Rogers,1978-04-21,35-49,Squamish/Whistler Outdoor,B07,V5T,Vancouver,BC,2025-08-05,True,,True,LOW
+100274,Debbie,Jackson,1959-10-23,65+,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2026-05-13,True,,True,LOW
+100275,Maxwell,Adkins,1947-07-02,65+,BC Tech Professional,B04,V6M,Vancouver,BC,2025-11-18,True,,True,LOW
+100276,Shelby,Huffman,1949-12-31,65+,BC Tech Professional,B05,V6P,Vancouver,BC,2025-12-19,True,,False,LOW
+100277,Mackenzie,Wells,1992-10-22,25-34,BC Tech Professional,B12,V7M,North Vancouver,BC,2025-09-16,True,,True,LOW
+100278,Gloria,Morris,1987-03-02,35-49,Gen Z Digital Native,B12,V7M,North Vancouver,BC,2025-06-12,True,,False,MEDIUM
+100279,Darrell,Smith,1974-01-24,50-64,Mission-Aligned Activists,B04,V6M,Vancouver,BC,2026-05-21,True,,True,LOW
+100280,Tammy,Jimenez,1966-06-13,50-64,Indigenous Banking,B17,V0N,Alert Bay,BC,2026-01-23,True,,True,LOW
+100281,Ashley,Hunt,1969-01-10,50-64,BC Tech Professional,B10,V6Y,Richmond,BC,2026-04-13,True,,True,LOW
+100282,Julia,Garza,1964-11-22,50-64,Affordable Housing Co-op,B02,V6K,Vancouver,BC,2026-03-06,True,,False,LOW
+100283,John,Bennett,1984-04-25,35-49,BC Tech Professional,B04,V6M,Vancouver,BC,2025-09-14,True,,True,LOW
+100284,Kevin,Lowe,1957-07-21,65+,Mission-Aligned Activists,B01,V6B,Vancouver,BC,2025-11-21,False,2025-07-20,True,LOW
+100285,Ashley,Parker,1986-04-15,35-49,Indigenous Banking,B13,V7T,West Vancouver,BC,2025-07-25,True,,True,LOW
+100286,Teresa,Cooper,1976-06-17,35-49,Gen Z Digital Native,B10,V6Y,Richmond,BC,2026-02-11,True,,True,LOW
+100287,Jennifer,Lawrence,1989-12-27,35-49,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-09-12,True,,True,MEDIUM
+100288,Thomas,Mcmahon,1957-05-31,65+,New Immigrant,B09,V5H,Burnaby,BC,2025-08-01,True,,False,LOW
+100289,Wayne,Bates,1981-06-24,35-49,Squamish/Whistler Outdoor,B06,V5K,Vancouver,BC,2026-05-20,True,,True,MEDIUM
+100290,David,Austin,1948-11-12,65+,BC Tech Professional,B14,V8W,Victoria,BC,2026-02-22,True,,True,LOW
+100291,Rickey,King,1961-12-06,50-64,New Immigrant,B01,V6B,Vancouver,BC,2025-08-21,True,,True,MEDIUM
+100292,Kenneth,Hernandez,1970-09-21,50-64,Vancouver Island Retiree,B11,V3T,Surrey,BC,2025-10-04,True,,True,LOW
+100293,Adam,Matthews,1983-03-18,35-49,Vancouver Island Retiree,B03,V5L,Vancouver,BC,2025-08-14,True,,False,MEDIUM
+100294,Marilyn,Wallace,1947-10-02,65+,BC Tech Professional,B17,V0N,Alert Bay,BC,2026-04-14,True,,True,LOW
+100295,Paul,Hill,1945-11-26,65+,Mission-Aligned Activists,B16,V8B,Squamish,BC,2026-04-04,True,,False,MEDIUM
+100296,Jessica,Rivas,1992-03-04,25-34,Mission-Aligned Activists,B12,V7M,North Vancouver,BC,2026-03-16,True,,False,LOW
+100297,Jodi,Jenkins,1957-12-16,65+,Mission-Aligned Activists,B15,V9R,Nanaimo,BC,2025-12-30,True,,True,LOW
+100298,Lawrence,Jackson,1960-12-18,65+,Squamish/Whistler Outdoor,B16,V8B,Squamish,BC,2026-05-05,True,,True,MEDIUM
+100299,Anthony,Lewis,1981-10-25,35-49,Mission-Aligned Activists,B16,V8B,Squamish,BC,2026-04-10,True,,True,LOW
+100300,Jennifer,Wolf,1987-07-15,35-49,New Immigrant,B11,V3T,Surrey,BC,2026-03-28,True,,False,MEDIUM
+100301,Mikayla,Ortega,1968-01-08,50-64,Mission-Aligned Activists,B16,V8B,Squamish,BC,2025-11-02,True,,True,MEDIUM
+100302,Craig,Cruz,1952-05-06,65+,Gen Z Digital Native,B05,V6P,Vancouver,BC,2025-12-11,True,,False,LOW
+100303,Deanna,Foster,1981-02-06,35-49,Affordable Housing Co-op,B14,V8W,Victoria,BC,2025-12-07,True,,True,LOW
+100304,Kevin,Daniels,1982-01-30,35-49,Affordable Housing Co-op,B02,V6K,Vancouver,BC,2026-02-18,True,,False,MEDIUM
+100305,Heather,Bailey,2005-06-20,<25,New Immigrant,B07,V5T,Vancouver,BC,2025-08-26,False,2025-07-25,True,LOW
+100306,John,Romero,2002-04-06,<25,BC Tech Professional,B07,V5T,Vancouver,BC,2026-04-06,True,,True,LOW
+100307,Christine,Gonzalez,1943-11-15,65+,Affordable Housing Co-op,B07,V5T,Vancouver,BC,2026-02-05,True,,True,LOW
+100308,Russell,Carpenter,1952-08-10,65+,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-08-19,True,,False,LOW
+100309,Nicholas,Crawford,1970-10-04,50-64,Vancouver Island Retiree,B03,V5L,Vancouver,BC,2025-12-29,True,,True,MEDIUM
+100310,Kurt,Johnson,1945-04-21,65+,BC Tech Professional,B10,V6Y,Richmond,BC,2026-02-05,True,,True,LOW
+100311,Matthew,Evans,1980-10-10,35-49,BC Tech Professional,B05,V6P,Vancouver,BC,2025-10-09,True,,False,MEDIUM
+100312,Tracey,Soto,1968-09-21,50-64,New Immigrant,B10,V6Y,Richmond,BC,2025-12-09,True,,True,LOW
+100313,Maria,Potts,1976-09-12,35-49,Vancouver Island Retiree,B15,V9R,Nanaimo,BC,2026-01-06,True,,True,LOW
+100314,Elizabeth,Frye,1960-03-31,65+,Gen Z Digital Native,B13,V7T,West Vancouver,BC,2025-09-13,True,,False,LOW
+100315,Marie,Bell,1974-10-18,50-64,Vancouver Island Retiree,B16,V8B,Squamish,BC,2026-03-31,True,,True,LOW
+100316,Jeffrey,Fisher,1967-02-09,50-64,Gen Z Digital Native,B13,V7T,West Vancouver,BC,2025-06-27,True,,True,LOW
+100317,Cindy,Browning,1969-09-24,50-64,BC Tech Professional,B08,V5B,Burnaby,BC,2025-07-02,True,,True,LOW
+100318,Lauren,Hansen,1997-10-08,25-34,Squamish/Whistler Outdoor,B15,V9R,Nanaimo,BC,2025-08-14,True,,True,MEDIUM
+100319,Michelle,Grimes,1966-05-05,50-64,Affordable Housing Co-op,B09,V5H,Burnaby,BC,2025-07-25,True,,True,MEDIUM
+100320,Joel,Thompson,1943-04-28,65+,Mission-Aligned Activists,B17,V0N,Alert Bay,BC,2026-05-01,False,2026-05-04,True,MEDIUM
+100321,Thomas,Cervantes,1982-03-04,35-49,New Immigrant,B07,V5T,Vancouver,BC,2026-04-06,False,2025-07-16,True,LOW
+100322,Jake,Johnson,1970-02-19,50-64,Affordable Housing Co-op,B12,V7M,North Vancouver,BC,2026-02-06,True,,True,MEDIUM
+100323,Craig,Robinson,1946-12-25,65+,BC Tech Professional,B08,V5B,Burnaby,BC,2025-08-11,True,,False,MEDIUM
+100324,Carolyn,Fields,1949-07-11,65+,BC Tech Professional,B10,V6Y,Richmond,BC,2025-07-01,True,,True,HIGH
+100325,Connie,Butler,2006-12-21,<25,New Immigrant,B11,V3T,Surrey,BC,2026-03-15,True,,True,MEDIUM
+100326,Priscilla,Davis,1962-08-07,50-64,BC Tech Professional,B11,V3T,Surrey,BC,2025-06-18,False,2026-04-14,True,LOW
+100327,Matthew,Hernandez,1945-10-11,65+,Squamish/Whistler Outdoor,B04,V6M,Vancouver,BC,2026-02-28,True,,True,LOW
+100328,Cory,Garcia,1982-10-20,35-49,Mission-Aligned Activists,B09,V5H,Burnaby,BC,2025-12-02,True,,True,MEDIUM
+100329,Morgan,Spencer,1995-05-30,25-34,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-09-04,True,,True,HIGH
+100330,Brooke,Martinez,1973-06-15,50-64,BC Tech Professional,B07,V5T,Vancouver,BC,2026-04-20,True,,False,LOW
+100331,Edward,Owens,1964-04-06,50-64,Mission-Aligned Activists,B01,V6B,Vancouver,BC,2025-07-23,True,,False,MEDIUM
+100332,Cory,Bolton,1997-10-25,25-34,Squamish/Whistler Outdoor,B11,V3T,Surrey,BC,2025-10-31,True,,True,HIGH
+100333,Rodney,Valentine,1993-11-29,25-34,New Immigrant,B17,V0N,Alert Bay,BC,2026-05-03,True,,True,LOW
+100334,Gina,Henderson,1947-06-01,65+,Mission-Aligned Activists,B03,V5L,Vancouver,BC,2025-08-21,True,,True,MEDIUM
+100335,Scott,Brown,2006-11-02,<25,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-08-18,True,,False,LOW
+100336,Julie,Cuevas,1972-10-14,50-64,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-06-25,False,2025-07-23,True,MEDIUM
+100337,Ronnie,Jones,1968-04-21,50-64,Mission-Aligned Activists,B11,V3T,Surrey,BC,2026-01-29,True,,True,LOW
+100338,Alexandria,Coleman,1988-06-12,35-49,Gen Z Digital Native,B07,V5T,Vancouver,BC,2026-03-11,True,,False,LOW
+100339,Gary,Gates,1964-07-03,50-64,Squamish/Whistler Outdoor,B12,V7M,North Vancouver,BC,2025-10-20,True,,True,LOW
+100340,Kylie,Scott,1981-03-01,35-49,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2026-03-20,False,2025-07-23,True,MEDIUM
+100341,Kristi,Neal,1994-04-19,25-34,New Immigrant,B13,V7T,West Vancouver,BC,2025-11-23,True,,False,MEDIUM
+100342,Karen,Jenkins,1965-06-25,50-64,BC Tech Professional,B12,V7M,North Vancouver,BC,2025-10-12,True,,False,LOW
+100343,Becky,Williamson,1983-03-24,35-49,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-12-27,True,,True,MEDIUM
+100344,Michaela,Delacruz,1962-06-19,50-64,Mission-Aligned Activists,B14,V8W,Victoria,BC,2025-12-02,True,,True,LOW
+100345,Judith,Jacobs,1961-11-28,50-64,Mission-Aligned Activists,B11,V3T,Surrey,BC,2026-04-23,True,,True,MEDIUM
+100346,Robert,Johnson,1953-05-13,65+,Vancouver Island Retiree,B11,V3T,Surrey,BC,2025-09-29,True,,True,HIGH
+100347,Alison,Roberts,1981-08-18,35-49,BC Tech Professional,B10,V6Y,Richmond,BC,2025-06-09,True,,True,LOW
+100348,Misty,Clark,1990-02-19,35-49,Vancouver Island Retiree,B08,V5B,Burnaby,BC,2026-03-06,True,,True,LOW
+100349,Jessica,Alexander,2002-12-08,<25,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2026-05-17,False,2025-07-18,True,LOW
+100350,Zachary,Cisneros,1965-01-05,50-64,Vancouver Island Retiree,B09,V5H,Burnaby,BC,2026-04-24,True,,False,MEDIUM
+100351,Monica,Wright,1961-12-11,50-64,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-12-28,True,,True,LOW
+100352,Carolyn,Morgan,2001-12-16,<25,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-11-26,True,,False,HIGH
+100353,Samantha,Little,1962-05-27,50-64,Affordable Housing Co-op,B04,V6M,Vancouver,BC,2026-01-09,True,,True,LOW
+100354,Richard,Coleman,1985-01-09,35-49,Squamish/Whistler Outdoor,B04,V6M,Vancouver,BC,2025-08-08,True,,True,LOW
+100355,Nicholas,Rodriguez,1971-11-16,50-64,Mission-Aligned Activists,B11,V3T,Surrey,BC,2025-08-09,True,,False,LOW
+100356,Madison,Jordan,1965-12-28,50-64,Gen Z Digital Native,B07,V5T,Vancouver,BC,2026-03-02,True,,False,LOW
+100357,Breanna,Hudson,1986-04-07,35-49,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-08-14,True,,False,LOW
+100358,Kathleen,Hughes,1965-01-16,50-64,Gen Z Digital Native,B07,V5T,Vancouver,BC,2026-01-08,True,,False,LOW
+100359,John,Castillo,1964-07-18,50-64,Affordable Housing Co-op,B07,V5T,Vancouver,BC,2025-10-02,True,,True,LOW
+100360,Steven,Morrison,1965-03-03,50-64,Affordable Housing Co-op,B04,V6M,Vancouver,BC,2026-01-15,True,,False,LOW
+100361,Kelly,Cantrell,1998-05-26,25-34,BC Tech Professional,B17,V0N,Alert Bay,BC,2025-12-31,False,2025-12-02,True,MEDIUM
+100362,Darren,Rivera,1993-10-01,25-34,BC Tech Professional,B07,V5T,Vancouver,BC,2026-05-01,True,,False,MEDIUM
+100363,Kevin,Hancock,1958-09-01,65+,Affordable Housing Co-op,B15,V9R,Nanaimo,BC,2026-02-26,True,,True,LOW
+100364,Aaron,Robinson,1988-03-26,35-49,New Immigrant,B03,V5L,Vancouver,BC,2025-08-29,True,,True,LOW
+100365,Gregory,Erickson,1946-07-17,65+,Affordable Housing Co-op,B03,V5L,Vancouver,BC,2025-10-06,True,,False,LOW
+100366,Susan,Fernandez,2003-02-12,<25,Mission-Aligned Activists,B10,V6Y,Richmond,BC,2025-09-05,True,,True,LOW
+100367,Cheyenne,Black,1948-03-16,65+,Gen Z Digital Native,B06,V5K,Vancouver,BC,2026-04-06,True,,False,LOW
+100368,Keith,Rodriguez,1982-02-23,35-49,BC Tech Professional,B02,V6K,Vancouver,BC,2025-06-16,True,,True,LOW
+100369,Darren,Bolton,1969-01-04,50-64,Vancouver Island Retiree,B12,V7M,North Vancouver,BC,2025-11-22,True,,True,LOW
+100370,Laura,Jones,2001-04-25,25-34,Affordable Housing Co-op,B14,V8W,Victoria,BC,2026-03-16,True,,True,MEDIUM
+100371,Jill,Price,1980-04-16,35-49,BC Tech Professional,B07,V5T,Vancouver,BC,2026-01-09,False,2025-07-15,False,LOW
+100372,Tara,Hoffman,1950-06-09,65+,Indigenous Banking,B04,V6M,Vancouver,BC,2025-10-13,True,,False,LOW
+100373,Kaylee,Mitchell,1942-12-25,65+,BC Tech Professional,B07,V5T,Vancouver,BC,2026-04-16,True,,True,LOW
+100374,Angela,Davenport,2002-04-07,<25,Affordable Housing Co-op,B11,V3T,Surrey,BC,2025-10-30,True,,True,LOW
+100375,Sarah,Perry,1970-07-08,50-64,Indigenous Banking,B06,V5K,Vancouver,BC,2025-10-11,True,,False,HIGH
+100376,Danielle,Galloway,1951-04-09,65+,Squamish/Whistler Outdoor,B07,V5T,Vancouver,BC,2026-01-30,True,,True,MEDIUM
+100377,Randy,Williams,1952-04-15,65+,BC Tech Professional,B10,V6Y,Richmond,BC,2025-06-01,True,,False,LOW
+100378,Audrey,Nicholson,1971-04-28,50-64,BC Tech Professional,B15,V9R,Nanaimo,BC,2026-02-16,True,,False,MEDIUM
+100379,Cynthia,Mueller,1970-07-05,50-64,Gen Z Digital Native,B08,V5B,Burnaby,BC,2025-10-26,True,,True,LOW
+100380,Kimberly,Hogan,1960-05-15,65+,Squamish/Whistler Outdoor,B07,V5T,Vancouver,BC,2025-09-08,True,,True,LOW
+100381,Joseph,Yang,1969-10-05,50-64,Indigenous Banking,B07,V5T,Vancouver,BC,2026-01-23,False,2025-08-02,False,LOW
+100382,Edward,Morris,1975-12-22,50-64,Squamish/Whistler Outdoor,B12,V7M,North Vancouver,BC,2025-12-07,True,,False,LOW
+100383,Hannah,Johnson,1991-10-03,25-34,New Immigrant,B05,V6P,Vancouver,BC,2025-08-10,False,2026-05-24,True,LOW
+100384,Steven,Jones,1948-03-14,65+,Squamish/Whistler Outdoor,B13,V7T,West Vancouver,BC,2025-07-05,True,,False,MEDIUM
+100385,Charles,Gamble,1967-03-14,50-64,Mission-Aligned Activists,B14,V8W,Victoria,BC,2026-04-10,True,,True,LOW
+100386,Elizabeth,Hill,1965-08-16,50-64,Squamish/Whistler Outdoor,B07,V5T,Vancouver,BC,2025-08-24,True,,True,HIGH
+100387,Matthew,Davis,1955-11-04,65+,Mission-Aligned Activists,B13,V7T,West Vancouver,BC,2025-12-15,True,,True,LOW
+100388,Daniel,Stephens,1976-12-22,35-49,New Immigrant,B12,V7M,North Vancouver,BC,2026-04-13,True,,True,HIGH
+100389,Steven,Bailey,1986-12-01,35-49,New Immigrant,B02,V6K,Vancouver,BC,2025-11-01,True,,True,LOW
+100390,Devin,Hernandez,1993-02-20,25-34,New Immigrant,B12,V7M,North Vancouver,BC,2025-08-25,True,,True,LOW
+100391,Felicia,Myers,1977-11-06,35-49,Affordable Housing Co-op,B07,V5T,Vancouver,BC,2025-09-21,False,2025-08-02,True,LOW
+100392,Thomas,Lee,1980-03-15,35-49,BC Tech Professional,B12,V7M,North Vancouver,BC,2025-06-12,True,,True,LOW
+100393,Sharon,Wells,1991-07-25,25-34,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-09-09,False,2025-07-06,False,LOW
+100394,Caitlin,Hanson,2001-06-03,<25,Vancouver Island Retiree,B01,V6B,Vancouver,BC,2025-07-23,True,,True,MEDIUM
+100395,Tina,Ferguson,1960-05-04,65+,BC Tech Professional,B13,V7T,West Vancouver,BC,2025-11-10,True,,False,MEDIUM
+100396,Michael,Walls,2006-09-04,<25,Affordable Housing Co-op,B11,V3T,Surrey,BC,2025-10-30,True,,True,HIGH
+100397,Thomas,Weeks,1988-11-02,35-49,BC Tech Professional,B07,V5T,Vancouver,BC,2025-11-26,True,,True,MEDIUM
+100398,Edwin,Gibson,2001-12-05,<25,Affordable Housing Co-op,B06,V5K,Vancouver,BC,2026-02-26,True,,True,MEDIUM
+100399,Stacy,Reeves,2000-02-06,25-34,Mission-Aligned Activists,B15,V9R,Nanaimo,BC,2025-08-31,True,,True,LOW
+100400,David,Ponce,1955-02-12,65+,New Immigrant,B09,V5H,Burnaby,BC,2025-08-07,True,,True,LOW
+100401,Charles,Stewart,1995-08-28,25-34,Affordable Housing Co-op,B17,V0N,Alert Bay,BC,2025-12-20,True,,False,LOW
+100402,Teresa,Park,1961-02-09,65+,BC Tech Professional,B07,V5T,Vancouver,BC,2026-04-29,True,,True,LOW
+100403,Sara,Carter,1996-05-20,25-34,Gen Z Digital Native,B07,V5T,Vancouver,BC,2026-05-24,False,2025-07-06,True,MEDIUM
+100404,Nancy,Valdez,1970-02-09,50-64,Mission-Aligned Activists,B16,V8B,Squamish,BC,2026-01-22,True,,True,LOW
+100405,Alexander,Rollins,2003-04-01,<25,New Immigrant,B07,V5T,Vancouver,BC,2025-08-14,True,,True,LOW
+100406,Connie,Flores,1954-09-26,65+,BC Tech Professional,B10,V6Y,Richmond,BC,2026-02-02,True,,True,MEDIUM
+100407,Tiffany,Massey,1958-02-05,65+,BC Tech Professional,B01,V6B,Vancouver,BC,2025-07-26,True,,False,LOW
+100408,Amber,Gilbert,1986-06-23,35-49,New Immigrant,B06,V5K,Vancouver,BC,2025-10-14,True,,True,LOW
+100409,Meagan,Johnston,1944-03-21,65+,Indigenous Banking,B04,V6M,Vancouver,BC,2025-08-10,True,,True,MEDIUM
+100410,Gina,Vaughn,1973-11-21,50-64,New Immigrant,B17,V0N,Alert Bay,BC,2025-11-25,True,,False,HIGH
+100411,Debra,Russo,1945-07-05,65+,New Immigrant,B01,V6B,Vancouver,BC,2026-05-07,True,,True,HIGH
+100412,Sharon,Peters,1954-09-21,65+,Affordable Housing Co-op,B13,V7T,West Vancouver,BC,2026-03-17,True,,True,MEDIUM
+100413,Lauren,Medina,1976-01-13,50-64,Affordable Housing Co-op,B07,V5T,Vancouver,BC,2025-06-09,True,,True,LOW
+100414,Dana,Eaton,1991-10-06,25-34,BC Tech Professional,B04,V6M,Vancouver,BC,2025-07-09,True,,True,HIGH
+100415,Ryan,Mahoney,1993-05-09,25-34,Mission-Aligned Activists,B14,V8W,Victoria,BC,2025-12-14,True,,False,HIGH
+100416,Carmen,Kennedy,1944-11-07,65+,Squamish/Whistler Outdoor,B11,V3T,Surrey,BC,2026-01-10,True,,False,LOW
+100417,Thomas,Martinez,1998-08-29,25-34,Affordable Housing Co-op,B15,V9R,Nanaimo,BC,2026-05-01,True,,True,MEDIUM
+100418,Michelle,Bernard,2001-10-24,<25,Vancouver Island Retiree,B15,V9R,Nanaimo,BC,2025-08-30,True,,False,LOW
+100419,John,Perez,1958-11-02,65+,Indigenous Banking,B12,V7M,North Vancouver,BC,2026-03-17,True,,False,LOW
+100420,Valerie,Stevens,1955-02-06,65+,Vancouver Island Retiree,B15,V9R,Nanaimo,BC,2025-09-29,True,,True,MEDIUM
+100421,David,Singh,1986-08-09,35-49,Mission-Aligned Activists,B10,V6Y,Richmond,BC,2025-10-17,True,,False,LOW
+100422,Michael,Long,1976-03-19,50-64,New Immigrant,B08,V5B,Burnaby,BC,2026-05-02,True,,True,MEDIUM
+100423,Dawn,Olsen,1994-05-15,25-34,Mission-Aligned Activists,B08,V5B,Burnaby,BC,2025-10-29,True,,True,HIGH
+100424,Kevin,Parker,1987-09-04,35-49,Gen Z Digital Native,B04,V6M,Vancouver,BC,2025-09-23,True,,True,LOW
+100425,Roberto,Graham,1969-10-31,50-64,BC Tech Professional,B02,V6K,Vancouver,BC,2025-05-29,True,,False,LOW
+100426,Christopher,Bennett,1969-12-11,50-64,New Immigrant,B04,V6M,Vancouver,BC,2025-08-26,True,,False,LOW
+100427,Jason,Stephens,1965-09-08,50-64,Affordable Housing Co-op,B16,V8B,Squamish,BC,2025-10-20,True,,False,LOW
+100428,Katrina,Rosario,1980-10-13,35-49,New Immigrant,B03,V5L,Vancouver,BC,2025-12-26,True,,True,MEDIUM
+100429,Logan,Klein,1958-09-05,65+,Vancouver Island Retiree,B17,V0N,Alert Bay,BC,2025-12-03,True,,True,HIGH
+100430,Lindsay,Castaneda,1989-09-05,35-49,BC Tech Professional,B15,V9R,Nanaimo,BC,2026-01-06,True,,True,MEDIUM
+100431,Christopher,Lee,1963-03-23,50-64,Mission-Aligned Activists,B02,V6K,Vancouver,BC,2025-07-08,True,,False,LOW
+100432,Christian,Thompson,1959-02-01,65+,Squamish/Whistler Outdoor,B14,V8W,Victoria,BC,2026-01-07,True,,True,LOW
+100433,Jeremiah,Parker,1989-01-13,35-49,New Immigrant,B15,V9R,Nanaimo,BC,2025-12-30,True,,True,LOW
+100434,Meagan,Williams,1968-03-18,50-64,Gen Z Digital Native,B17,V0N,Alert Bay,BC,2025-07-01,True,,True,MEDIUM
+100435,Susan,Blackwell,1959-06-29,65+,Affordable Housing Co-op,B07,V5T,Vancouver,BC,2025-10-15,True,,True,MEDIUM
+100436,Christopher,Williams,1960-07-20,65+,Gen Z Digital Native,B08,V5B,Burnaby,BC,2026-01-22,True,,False,MEDIUM
+100437,Kimberly,Rogers,1996-05-31,25-34,Affordable Housing Co-op,B11,V3T,Surrey,BC,2025-08-16,True,,True,MEDIUM
+100438,Kathleen,Oneal,1994-10-27,25-34,Mission-Aligned Activists,B01,V6B,Vancouver,BC,2026-01-09,True,,False,LOW
+100439,Julie,Barnes,1975-02-17,50-64,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2026-03-03,False,2025-08-04,False,LOW
+100440,Gina,Wilson,1949-04-18,65+,Indigenous Banking,B13,V7T,West Vancouver,BC,2025-10-28,True,,False,LOW
+100441,Michelle,Wright,1945-01-14,65+,BC Tech Professional,B10,V6Y,Richmond,BC,2025-08-10,True,,True,LOW
+100442,Barbara,Stewart,1962-11-22,50-64,New Immigrant,B17,V0N,Alert Bay,BC,2025-09-28,True,,True,LOW
+100443,Christina,Nelson,1956-04-22,65+,Vancouver Island Retiree,B04,V6M,Vancouver,BC,2025-06-18,True,,True,MEDIUM
+100444,Renee,Knight,1986-03-31,35-49,Indigenous Banking,B16,V8B,Squamish,BC,2025-07-09,True,,True,LOW
+100445,Timothy,Stevens,1959-06-21,65+,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2026-01-30,True,,True,LOW
+100446,Jennifer,Harmon,1975-07-28,50-64,Indigenous Banking,B05,V6P,Vancouver,BC,2026-05-19,True,,True,LOW
+100447,David,Brock,1992-01-03,25-34,Gen Z Digital Native,B16,V8B,Squamish,BC,2025-06-08,True,,False,MEDIUM
+100448,Harry,Richmond,1967-08-23,50-64,BC Tech Professional,B11,V3T,Surrey,BC,2025-10-07,True,,False,LOW
+100449,Richard,Hansen,1982-03-12,35-49,Vancouver Island Retiree,B10,V6Y,Richmond,BC,2025-07-30,True,,False,LOW
+100450,Angie,Jones,1941-11-25,65+,Vancouver Island Retiree,B01,V6B,Vancouver,BC,2025-09-21,True,,True,MEDIUM
+100451,Tina,Williams,1999-09-26,25-34,New Immigrant,B16,V8B,Squamish,BC,2025-06-17,True,,True,LOW
+100452,David,Smith,1962-02-02,50-64,Mission-Aligned Activists,B16,V8B,Squamish,BC,2025-07-07,True,,True,LOW
+100453,Andrew,Acevedo,1944-10-15,65+,New Immigrant,B12,V7M,North Vancouver,BC,2025-07-16,True,,False,HIGH
+100454,Brent,Goodwin,1970-09-06,50-64,Squamish/Whistler Outdoor,B03,V5L,Vancouver,BC,2025-10-06,True,,True,HIGH
+100455,Trevor,Waller,1980-08-16,35-49,BC Tech Professional,B06,V5K,Vancouver,BC,2026-02-12,True,,True,LOW
+100456,Shawn,Gonzalez,1943-12-17,65+,BC Tech Professional,B02,V6K,Vancouver,BC,2026-05-20,True,,False,HIGH
+100457,Tricia,Woods,1961-12-23,50-64,Squamish/Whistler Outdoor,B16,V8B,Squamish,BC,2025-12-02,True,,True,LOW
+100458,Heather,Davis,1987-03-12,35-49,Mission-Aligned Activists,B03,V5L,Vancouver,BC,2025-07-02,False,2025-07-16,True,HIGH
+100459,Jennifer,Nash,1969-02-25,50-64,Mission-Aligned Activists,B05,V6P,Vancouver,BC,2025-09-08,True,,True,LOW
+100460,Kevin,Allen,2000-09-02,25-34,Gen Z Digital Native,B17,V0N,Alert Bay,BC,2026-02-05,True,,False,LOW
+100461,Adam,Johnson,1946-12-02,65+,Mission-Aligned Activists,B15,V9R,Nanaimo,BC,2026-02-23,True,,False,HIGH
+100462,Stacey,Williams,1975-03-04,50-64,Mission-Aligned Activists,B06,V5K,Vancouver,BC,2025-10-09,True,,False,LOW
+100463,Crystal,Smith,1961-07-22,50-64,New Immigrant,B03,V5L,Vancouver,BC,2026-02-20,True,,True,MEDIUM
+100464,Garrett,Gonzalez,1941-11-10,65+,BC Tech Professional,B08,V5B,Burnaby,BC,2025-12-15,True,,True,HIGH
+100465,Christopher,Jordan,1970-08-23,50-64,Mission-Aligned Activists,B06,V5K,Vancouver,BC,2026-04-11,True,,True,MEDIUM
+100466,Rebekah,Thompson,1947-11-27,65+,Mission-Aligned Activists,B04,V6M,Vancouver,BC,2025-05-31,True,,False,HIGH
+100467,Robin,Miller,1980-06-10,35-49,Vancouver Island Retiree,B09,V5H,Burnaby,BC,2026-03-02,True,,False,LOW
+100468,Robert,Williams,2007-04-14,<25,Mission-Aligned Activists,B02,V6K,Vancouver,BC,2025-12-21,True,,True,LOW
+100469,Kimberly,Parsons,1987-11-22,35-49,New Immigrant,B15,V9R,Nanaimo,BC,2025-08-02,True,,True,MEDIUM
+100470,Shannon,Smith,1998-04-22,25-34,Mission-Aligned Activists,B07,V5T,Vancouver,BC,2025-10-11,True,,False,MEDIUM
+100471,Victor,Bowen,1963-10-14,50-64,Mission-Aligned Activists,B06,V5K,Vancouver,BC,2025-08-20,True,,True,MEDIUM
+100472,Christine,Harris,1979-12-24,35-49,Gen Z Digital Native,B07,V5T,Vancouver,BC,2025-09-28,True,,True,LOW
+100473,Carlos,Wiley,1997-05-18,25-34,BC Tech Professional,B08,V5B,Burnaby,BC,2026-03-18,True,,True,LOW
+100474,Travis,Franco,1953-12-16,65+,Mission-Aligned Activists,B02,V6K,Vancouver,BC,2025-10-23,True,,True,LOW
+100475,Gabrielle,Garcia,2006-09-24,<25,Indigenous Banking,B06,V5K,Vancouver,BC,2025-10-15,True,,False,LOW
+100476,Micheal,Baxter,1969-01-31,50-64,Vancouver Island Retiree,B17,V0N,Alert Bay,BC,2025-08-12,True,,False,LOW
+100477,Brandy,Mcdowell,1950-05-01,65+,Squamish/Whistler Outdoor,B09,V5H,Burnaby,BC,2025-11-12,True,,False,MEDIUM
+100478,Robyn,Galloway,1980-12-07,35-49,Squamish/Whistler Outdoor,B07,V5T,Vancouver,BC,2025-12-15,False,2025-07-24,False,LOW
+100479,Elizabeth,Ruiz,2002-06-14,<25,Affordable Housing Co-op,B02,V6K,Vancouver,BC,2025-11-15,True,,False,MEDIUM
+100480,Jordan,Strong,1963-11-22,50-64,Gen Z Digital Native,B04,V6M,Vancouver,BC,2025-07-22,True,,True,LOW
+100481,Randall,Rasmussen,1945-02-16,65+,BC Tech Professional,B12,V7M,North Vancouver,BC,2025-07-19,True,,False,LOW
+100482,Cole,Jimenez,1995-03-29,25-34,Gen Z Digital Native,B04,V6M,Vancouver,BC,2025-07-21,True,,True,LOW
+100483,April,Archer,1993-04-18,25-34,Squamish/Whistler Outdoor,B04,V6M,Vancouver,BC,2025-12-13,True,,True,LOW
+100484,Bonnie,Gonzalez,1995-02-03,25-34,Vancouver Island Retiree,B10,V6Y,Richmond,BC,2026-04-10,True,,True,MEDIUM
+100485,Christopher,Adams,1977-08-14,35-49,Gen Z Digital Native,B10,V6Y,Richmond,BC,2026-04-07,True,,False,LOW
+100486,Traci,Sutton,1971-06-10,50-64,BC Tech Professional,B11,V3T,Surrey,BC,2026-03-24,True,,True,MEDIUM
+100487,Eugene,Baker,1986-05-14,35-49,Affordable Housing Co-op,B04,V6M,Vancouver,BC,2026-01-31,False,2025-10-07,True,LOW
+100488,Kara,Russell,1995-02-23,25-34,Vancouver Island Retiree,B07,V5T,Vancouver,BC,2025-06-12,True,,True,LOW
+100489,Zachary,Jackson,1994-09-18,25-34,Vancouver Island Retiree,B11,V3T,Surrey,BC,2026-03-24,True,,True,LOW
+100490,Donna,Carr,1943-01-15,65+,BC Tech Professional,B09,V5H,Burnaby,BC,2025-06-11,True,,True,LOW
+100491,Alexis,Cross,2006-02-24,<25,BC Tech Professional,B14,V8W,Victoria,BC,2025-06-25,True,,True,LOW
+100492,Dennis,Le,1988-08-03,35-49,Mission-Aligned Activists,B10,V6Y,Richmond,BC,2025-09-06,True,,False,LOW
+100493,Eric,Burgess,1951-08-02,65+,New Immigrant,B04,V6M,Vancouver,BC,2025-10-26,True,,False,LOW
+100494,Frank,Walker,1950-05-18,65+,BC Tech Professional,B09,V5H,Burnaby,BC,2025-11-10,True,,False,MEDIUM
+100495,Tiffany,Mueller,1972-03-23,50-64,Mission-Aligned Activists,B02,V6K,Vancouver,BC,2025-07-14,False,2026-01-07,True,LOW
+100496,Brittney,Lyons,1986-06-16,35-49,Squamish/Whistler Outdoor,B17,V0N,Alert Bay,BC,2026-05-14,True,,False,MEDIUM
+100497,Brian,Duarte,1944-04-25,65+,Vancouver Island Retiree,B13,V7T,West Vancouver,BC,2026-02-04,True,,False,LOW
+100498,Valerie,Matthews,1949-04-29,65+,New Immigrant,B04,V6M,Vancouver,BC,2026-01-26,True,,True,LOW
+100499,Alex,Martinez,1978-01-07,35-49,Gen Z Digital Native,B12,V7M,North Vancouver,BC,2026-03-16,True,,False,LOW

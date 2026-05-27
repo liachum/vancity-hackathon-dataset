@@ -1,0 +1,42 @@
+name: Regenerate + validate
+
+on:
+  pull_request:
+    paths:
+      - "generators/**"
+      - "requirements.txt"
+      - ".github/workflows/validate.yml"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Regenerate data and validate PK/FK
+        run: |
+          python -m generators.generate_all --out /tmp/vancity_out
+          python -m generators.render_sql
+
+      - name: Confirm row counts (15 tables, 500 rows each)
+        run: |
+          python -c "
+          from pathlib import Path
+          import pandas as pd
+          for f in sorted(Path('/tmp/vancity_out/csv').glob('*.csv')):
+              n = sum(1 for _ in f.open()) - 1
+              assert n == 500, f'{f.name}: {n} rows (expected 500)'
+              print(f'{f.name}: {n} rows OK')
+          assert len(list(Path('/tmp/vancity_out/csv').glob('*.csv'))) == 15
+          print('15 tables, 500 rows each — validated.')
+          "
